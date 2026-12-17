@@ -61,30 +61,17 @@ nav [aria-current]{text-decoration:underline 2px var(--red);text-underline-offse
 .highlights{border-bottom:2px solid;overflow:clip;overflow-clip-margin:6px}
 /* All stories share a grid cell so the tallest headline sets the height once. */
 .slides{display:grid;grid-template-columns:minmax(0,1fr);touch-action:pan-y pinch-zoom}
-.slides .hero{grid-area:1/1;min-width:0;border:0;padding-bottom:12px}
+.slides .hero{grid-area:1/1;min-width:0;border:0}
 .slides .hero[inert]{visibility:hidden;opacity:0;pointer-events:none}
 .slides .feature{min-width:0}
 .slides .lead.long.extended h1{font-size:clamp(26px,3.18vw,52px)}
 .slides .lead.extended h1 a{text-wrap:pretty}
 .slides .trail{flex-wrap:wrap}
 .slides .trail i{min-width:14px}
-.slide-controls{display:flex;align-items:center;justify-content:center;padding-bottom:10px}
-.slide-controls button{width:44px;min-width:0;height:44px;flex-shrink:0}
-.slide-controls .pick{flex:0 1 48px;padding:0 3px;position:relative}
-.pick:before{content:'';position:absolute;inset:auto 3px;height:3px;background:#c6c3bc}
-.pick span{position:relative;height:3px;width:100%;background:#c6c3bc;transform-origin:left}
-.pick[aria-current] span,.pick:hover span{background:var(--red)}
-.slide-controls .next{margin-left:6px}
-.slide-controls .previous{margin-right:6px}
-.rotation svg{width:15px;fill:currentColor}
-.rotation:not(.paused) svg+svg,.rotation.paused svg:first-child{display:none}
-.slide-controls button:is(:hover,:active){color:var(--red)}
-.slide-controls button:active{transform:scale(.94)}
+.slides.dragging{cursor:grabbing;user-select:none}
 @media(max-width:760px){
- .slides .hero{padding-bottom:8px}
  .slides .lead.long.extended h1{font-size:clamp(25px,7.5vw,46px)}
  .slides .hero{justify-content:space-between}
- .slide-controls{padding-bottom:5px}
  .slides .trail{letter-spacing:0}
 }
 @media(max-height:500px) and (min-width:620px) and (max-width:1050px){
@@ -422,15 +409,17 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  to{opacity:1;transform:translateY(0)}
 }
 @media screen and (prefers-reduced-motion:no-preference){
- .slides .hero{transition:transform .22s ease-out}
- .slides .hero[inert]{transform:translateX(var(--exit,-34px));transition:opacity .16s,transform .2s,visibility 0s .2s}
+ .slides{--fade:1.15s}
+ .slides.manual{--fade:.32s}
+ .slides .hero{transition:opacity var(--fade) ease-in-out,transform .2s ease-out}
+ .slides .hero[inert]{transform:translateX(var(--drag,0));transition:opacity var(--fade) ease-in-out,visibility 0s var(--fade)}
+ /* Clear the outgoing type before the next headline appears over the fading artwork. */
+ .slides .lead>*,.slides .trail{transition:opacity calc(var(--fade)*.5) ease-out calc(var(--fade)*.42)}
+ .slides .hero[inert] .lead>*,.slides .hero[inert] .trail{opacity:0;transition-delay:0s}
  .slides.dragging .hero:not([inert]){transition:none;transform:translateX(var(--drag))}
- .hero .lead>*,.hero .feature,.arriving{animation:story-in .48s cubic-bezier(.2,.7,.25,1) backwards}
- .hero .feature{animation-delay:70ms}
- .hero .lead p{animation-delay:105ms}
- .hero .row{animation-delay:140ms}
+ .arriving{animation:story-in .48s cubic-bezier(.2,.7,.25,1) backwards}
  .awaiting-entry{opacity:0}
- .hero:focus-within .lead>*,.hero:focus-within .feature,.arriving:focus-within{animation:none}
+ .arriving:focus-within{animation:none}
  .awaiting-entry:focus-within{opacity:1}
 }
 @media screen and (min-width:761px) and (prefers-reduced-motion:no-preference){

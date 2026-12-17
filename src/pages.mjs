@@ -46,15 +46,8 @@ const hero=(s,index=0)=>`<article class="hero"${index?' inert aria-hidden="true"
 </article>`
 function highlights(stories){
  if(stories.length===1)return hero(stories[0])
- const selectors=stories.map((s,i)=>`<button class="pick" aria-label="Story ${i+1} of ${stories.length} – ${escape(s.headline)}"${i?'':' aria-current="true"'}><span></span></button>`)
  return `<section class="highlights" aria-label="Featured stories" aria-roledescription="carousel">
    <div class="slides">${stories.map(hero).join('')}</div>
-   <div class="slide-controls" hidden>
-     <button class="rotation" aria-label="Pause rotation">${icon('pause')}${icon('play')}</button>
-     <button class="previous" aria-label="Previous story">${icon('chevron-left')}</button>
-     ${selectors.join('')}
-     <button class="next" aria-label="Next story">${icon('chevron-right')}</button>
-   </div>
  </section>`
 }
 const card=s=>`<article class="card" data-story="${s.slug}" data-section="${s.section}">

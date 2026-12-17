@@ -63,70 +63,36 @@ if(highlights)setupHighlights(highlights)
 function setupHighlights(root){
  const track=root.querySelector('.slides')
  const slides=[...track.children]
- const controls=root.querySelector('.slide-controls')
- const picks=[...controls.querySelectorAll('.pick')]
- const rotation=controls.querySelector('.rotation')
  const motion=matchMedia('(prefers-reduced-motion: reduce)')
- let current=0, paused=motion.matches, visible=true, hovering=false, drag=null, timer, fill
- const interval=4200
+ let current=0, visible=true, drag=null, timer
+ const interval=6000
 
  function schedule(){
    clearTimeout(timer)
-   fill?.cancel()
-   rotation.classList.toggle('paused',paused)
-   rotation.setAttribute('aria-label',paused?'Start rotation':'Pause rotation')
-   track.setAttribute('aria-live',paused?'polite':'off')
-   if(paused || !visible || document.hidden || hovering || drag)return
-   if(!motion.matches)fill=picks[current].firstElementChild.animate(
-     [{transform:'scaleX(.18)'},{transform:'scaleX(1)'}],interval)
-   timer=setTimeout(()=>show(current+1),interval)
+   if(motion.matches || !visible || document.hidden || drag || root.matches(':focus-within'))return
+   timer=setTimeout(()=>show(1,false),interval)
  }
- function show(target){
-   const next=(target+slides.length)%slides.length
-   if(next===current)return schedule()
-   const direction=Math.sign(target-current)
+ function show(direction,manual=true){
+   const next=(current+direction+slides.length)%slides.length
    const outgoing=slides[current], incoming=slides[next]
-   outgoing.getAnimations().forEach(a=>a.cancel())
-   outgoing.style.setProperty('--exit',direction*-36+'px')
+   track.classList.toggle('manual',manual)
    outgoing.setAttribute('inert','')
    outgoing.setAttribute('aria-hidden','true')
-   picks[current].removeAttribute('aria-current')
    current=next
-   picks[next].setAttribute('aria-current','true')
    incoming.removeAttribute('inert')
    incoming.removeAttribute('aria-hidden')
-   if(!motion.matches){
-     incoming.style.removeProperty('--exit')
-     incoming.animate([
-       {opacity:0,transform:'translateX('+direction*48+'px)'},
-       {opacity:1,transform:'translateX(0)'}
-     ],{duration:360,delay:75,fill:'backwards',easing:'cubic-bezier(.2,.75,.25,1)'})
-   }
    schedule()
  }
- controls.querySelector('.previous').onclick=()=>show(current-1)
- controls.querySelector('.next').onclick=()=>show(current+1)
- picks.forEach((button,i)=>button.onclick=()=>show(i))
- rotation.onclick=()=>{paused=!paused;schedule()}
  root.addEventListener('keydown',e=>{
-   if(e.key!=='ArrowRight' && e.key!=='ArrowLeft')return
+   if(e.altKey || e.ctrlKey || e.metaKey || !['ArrowRight','ArrowLeft'].includes(e.key))return
    e.preventDefault()
-   paused=true
-   show(current+(e.key==='ArrowRight'?1:-1))
-   picks[current].focus({preventScroll:true})
+   show(e.key==='ArrowRight'?1:-1)
+   slides[current].querySelector('h1 a').focus({preventScroll:true})
  })
- root.addEventListener('focusin',e=>{
-   if(track.contains(e.target)||e.target.matches(':focus-visible')){
-     paused=true
-     schedule()
-   }
- })
- track.addEventListener('pointermove',e=>{
-   if(e.pointerType==='mouse' && !hovering && (e.movementX||e.movementY)){hovering=true;schedule()}
- })
- track.addEventListener('pointerleave',()=>{if(hovering){hovering=false;schedule()}})
+ root.addEventListener('focusin',schedule)
+ root.addEventListener('focusout',()=>queueMicrotask(schedule))
  document.addEventListener('visibilitychange',schedule)
- motion.addEventListener('change',()=>{paused=motion.matches;schedule()})
+ motion.addEventListener('change',schedule)
  if('IntersectionObserver' in window){
    new IntersectionObserver(([entry])=>{
      visible=entry.intersectionRatio>=.25
@@ -135,10 +101,14 @@ function setupHighlights(root){
  }
 
  // Let vertical scrolling and pinch zoom stay native. Capture only a horizontal swipe.
+ track.addEventListener('dragstart',e=>e.preventDefault())
  track.addEventListener('pointerdown',e=>{
-   if(!e.isPrimary || e.pointerType==='mouse' || e.target.closest('button'))return
+   if(!e.isPrimary || e.button!==0 || e.target.closest('button'))return
    drag={id:e.pointerId,x:e.clientX,y:e.clientY,time:e.timeStamp}
    schedule()
+ })
+ track.addEventListener('pointerleave',e=>{
+   if(e.pointerId===drag?.id && !drag.active)finishSwipe()
  })
  track.addEventListener('pointermove',e=>{
    if(e.pointerId!==drag?.id)return
@@ -150,24 +120,26 @@ function setupHighlights(root){
      track.setPointerCapture(e.pointerId)
      track.classList.add('dragging')
    }
-   track.style.setProperty('--drag',dx*.45+'px')
+   slides[current].style.setProperty('--drag',Math.max(-44,Math.min(44,dx*.35))+'px')
  })
  function finishSwipe(e){
    const start=drag
    drag=null
    track.classList.remove('dragging')
-   track.style.removeProperty('--drag')
    if(e && start.active){
      const dx=e.clientX-start.x
      const velocity=Math.abs(dx)/Math.max(1,e.timeStamp-start.time)
      if(Math.abs(dx)>55 || (Math.abs(dx)>20 && velocity>.35))
-       return show(current-Math.sign(dx))
+       return show(-Math.sign(dx))
    }
+   slides[current].style.removeProperty('--drag')
    schedule()
  }
+ track.addEventListener('transitionend',e=>{
+   if(e.propertyName==='opacity' && e.target.hasAttribute('inert'))e.target.style.removeProperty('--drag')
+ })
  track.addEventListener('pointercancel',e=>{if(e.pointerId===drag?.id)finishSwipe()})
  track.addEventListener('pointerup',e=>{if(e.pointerId===drag?.id)finishSwipe(e)})
- controls.hidden=false
  schedule()
 }
 const query=$('#query')
