@@ -22,6 +22,15 @@ assert(get('/article/test-one/').includes('Text with &lt;markup&gt; &amp; specia
 assert(get('/article/test-one/').includes('https://example.org/test.pdf'))
 assert(get('/article/test-one/').includes('href="/article/test-two/"'))
 assert(get('/domino-chain/').includes('/article/test-one/'))
+const feedStories=Array.from({length:11},(_,i)=>({...fixture,slug:'feed-'+i,deck:'Teaser '+i}))
+const front=pages([preview,...feedStories],settings).find(p=>p.path==='/').html
+assert(front.includes('href="/article/feed-0/"'))
+assert.deepEqual([...front.matchAll(/data-story="([^"]+)"/g)].map(m=>m[1]),feedStories.slice(1).map(s=>s.slug))
+assert.equal((front.match(/class="card"/g)||[]).length,3)
+assert.equal((front.match(/class="feed-story"/g)||[]).length,7)
+assert(front.includes('Teaser 10') && front.includes('1 min read'))
+assert(!front.includes('/article/sample/'))
+assert(!get('/').includes('class="feed"'))
 for(const page of pages(read('stories'),settings)){
  for(const match of page.html.matchAll(/href="(\/[^"]*\/)"/g)){
   assert(pagesCache().has(match[1]),match[1])

@@ -14,6 +14,22 @@ document.addEventListener('keydown',e=>{
 })
 document.addEventListener('click',e=>{if(!e.target.closest('header'))setMenu(false)})
 const cards=[...document.querySelectorAll('[data-story]')]
+// Keep the full feed readable without scripts and on history restores.
+if($('.latest') && 'IntersectionObserver' in window &&
+   matchMedia('(prefers-reduced-motion: no-preference)').matches &&
+   performance.getEntriesByType('navigation')[0]?.type!=='back_forward'){
+ const observer=new IntersectionObserver(entries=>{
+   for(const entry of entries){
+     if(!entry.isIntersecting)continue
+     observer.unobserve(entry.target)
+     entry.target.classList.replace('awaiting-entry','arriving')
+   }
+ })
+ for(const card of cards){
+   card.classList.add('awaiting-entry')
+   observer.observe(card)
+ }
+}
 const buttons=[...document.querySelectorAll('[data-save]')]
 function bookmarks(){
  try{return new Set(JSON.parse(localStorage.getItem('cd-saved')||'[]'))}catch{return new Set()}

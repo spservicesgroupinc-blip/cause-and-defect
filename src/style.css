@@ -352,3 +352,53 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:760px) and (min-height:501px){
  .lead.long.extended h1{font-size:clamp(30px,8.7vw,50px)}
 }
+
+/* Continue the front page with one story per row. */
+.feed{border-top:2px solid;margin-top:32px}
+.feed-story{
+ position:relative;display:grid;grid-template-columns:minmax(0,1fr) 30%;
+ align-content:center;column-gap:5%;padding:clamp(20px,2.3vw,36px) 0;
+}
+.feed-story+.feed-story{border-top:1px solid}
+.feed-story .cardline{margin:-8px 0 5px}
+.feed-story .photo{grid-column:2;grid-row:1/5;align-self:center}
+.feed-story .photo img{aspect-ratio:1.5}
+.feed-story h2{font-size:clamp(28px,2.8vw,44px);line-height:1.05}
+.feed-story h2 a:after{content:'';position:absolute;inset:0;z-index:1}
+.feed-story .cardline :is(a,button){position:relative;z-index:2}
+.feed-story p{margin-top:10px;max-width:66ch;color:#363633;font-size:clamp(16px,1.22vw,19px);line-height:1.45;letter-spacing:-.015em;text-wrap:pretty}
+.feed-meta{display:flex;gap:12px;align-items:center;margin-top:16px;font:500 12px/1.4 var(--mono);text-transform:uppercase;color:var(--gray)}
+.feed-meta svg{color:var(--red);stroke-width:2.2}
+@media(hover:hover){
+ .feed-story h2 a:hover{color:var(--red)}
+ .feed-story h2:has(a:hover)+.photo img{transform:scale(1.035)}
+}
+@media(max-width:760px){
+ .feed{margin-top:16px;border-width:1px}
+ .feed-story{grid-template-columns:minmax(0,1fr) 28%;column-gap:15px;padding:9px 0 20px}
+ .feed-story .cardline{grid-column:1/-1;margin:0 0 4px;font-size:11px}
+ .feed-story .photo{grid-row:2;align-self:start}
+ .feed-story .photo img{aspect-ratio:1.05}
+ .feed-story h2{font-size:clamp(22px,5.9vw,31px);line-height:1.07;letter-spacing:-.014em}
+ .feed-story p,.feed-meta{grid-column:1/-1}
+ .feed-story p{font-size:15px}
+ .feed-meta{font-size:11px;margin-top:12px}
+}
+
+@keyframes story-in{
+ from{opacity:0;transform:translateY(14px)}
+ to{opacity:1;transform:translateY(0)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ .hero .lead>*,.hero .feature,.arriving{animation:story-in .48s cubic-bezier(.2,.7,.25,1) backwards}
+ .hero .feature{animation-delay:70ms}
+ .hero .lead p{animation-delay:105ms}
+ .hero .row{animation-delay:140ms}
+ .awaiting-entry{opacity:0}
+ .hero:focus-within .lead>*,.hero:focus-within .feature,.arriving:focus-within{animation:none}
+ .awaiting-entry:focus-within{opacity:1}
+}
+@media screen and (min-width:761px) and (prefers-reduced-motion:no-preference){
+ .latest .arriving:nth-child(2){animation-delay:65ms}
+ .latest .arriving:nth-child(3){animation-delay:130ms}
+}

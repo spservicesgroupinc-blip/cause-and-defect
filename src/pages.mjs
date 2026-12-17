@@ -51,6 +51,24 @@ const card=s=>`<article class="card" data-story="${s.slug}" data-section="${s.se
   <div class="smallchain"><span>Cause <i></i> Defect</span> ${s.commentary?'Commentary':s.draft?'Draft':s.preview?'Preview':'Chain #'+escape(s.chain)}</div>${advisory}
 </article>`
 const grid=stories=>`<div class="grid">${stories.map(card).join('')}</div>`
+function readTime(s){
+ const words=s.paragraphs.join(' ').trim()
+ return words?Math.ceil(words.split(/\s+/).length/225)+' min read':''
+}
+const feedStory=s=>`<article class="feed-story" data-story="${s.slug}">
+  <div class="cardline"><a href="/section/${s.section}/">${label(s)}</a>${save(s,true)}</div>
+  <h2><a href="${href(s)}">${escape(s.headline)}</a></h2>
+  <div class="photo">${image(s)}</div>
+  ${s.deck?`<p>${escape(s.deck)}</p>`:''}
+  <div class="feed-meta">${[metadata(s),readTime(s)].filter(Boolean).join(' &nbsp;·&nbsp; ')} ${icon('arrow-right')}</div>
+</article>`
+function frontPage(list){
+ if(!list.length)return heading('Cause & Defect',tagline)
+ const [lead,...stories]=list
+ const top=stories.slice(0,3),rest=stories.slice(3)
+ return hero(lead)+(top.length?`<section class="latest"><div class="sectionbar"><h2>Latest Investigations</h2>${link('/investigations/','View all')}</div>${grid(top)}</section>`:'')
+  +(rest.length?`<section class="feed" aria-label="More investigations">${rest.map(feedStory).join('')}</section>`:'')
+}
 const link=(url,title)=>`<a class="more" href="${url}">${title} ${icon('arrow-right')}</a>`
 const back=`<a class="back" href="/">${icon('arrow-left')} Front page</a>`
 const heading=(title,desc='')=>`${back}<h1>${escape(title)}</h1>${desc?`<p class="deck">${escape(desc)}</p>`:''}`
@@ -69,8 +87,7 @@ function receipt(src){
 }
 function article(s,stories){
  const next=stories.find(item=>item.slug===s.next)||(s.seriesPart&&stories.find(item=>item.seriesPart===s.seriesPart+1))
- const words=s.paragraphs.join(' ').trim().split(/\s+/).length
- const readingTime=s.paragraphs.length?Math.ceil(words/225)+' min read':''
+ const readingTime=readTime(s)
  return `<article class="reader${s.commentary?' commentary':''}">${readingTime?'<div id="progress" aria-hidden="true"></div>':''}
   ${back}
   <div class="meta"><a href="/section/${s.section}/">${label(s)}</a><span>Chain #${escape(s.chain)} &nbsp;•&nbsp; ${metadata(s)}</span></div>
@@ -126,7 +143,7 @@ ${story?.preview||(!story&&!stories.some(s=>!s.preview))?'<meta name="robots" co
  }
  const published=stories.filter(s=>!s.preview)
  const list=published.length?published:stories
- add('/','',(list.length?hero(list[0])+(list.length>1?`<section class="latest"><div class="sectionbar"><h2>Latest Investigations</h2>${link('/investigations/','View all')}</div>${grid(list.slice(1,4))}</section>`:''):heading('Cause & Defect',tagline))+`<div class="seriesbar"><div><b>Four-part series</b><h2>The Domino Chain</h2></div>${link('/domino-chain/','Explore the series')}</div>`)
+ add('/','',frontPage(list)+`<div class="seriesbar"><div><b>Four-part series</b><h2>The Domino Chain</h2></div>${link('/domino-chain/','Explore the series')}</div>`)
  for(const [key,[name,description]] of Object.entries(sections)){
    const matches=list.filter(s=>s.section===key)
    add('/section/'+key+'/',name,heading(name,description)+(matches.length?grid(matches):`<div class="upcoming"><img src="/assets/contract.webp" alt="">${empty('No investigations in this section yet.')}</div>`),key)
