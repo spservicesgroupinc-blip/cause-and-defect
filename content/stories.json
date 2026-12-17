@@ -60,17 +60,55 @@
   {
     "slug": "sugar-research",
     "section": "food-pharma",
-    "headline": "Sugar Industry Pays Scientists $50,000 to Blame Fat",
+    "headline": "Sugar Industry Pays Scientists $50,000 to Blame Fat; Sixty Years Later, Schools Serve Kids Chocolate Milk to Fight Obesity",
     "highlight": "$50,000",
-    "deck": "Sixty years later, schools serve kids chocolate milk to fight obesity.",
     "chain": "01",
-    "cause": "1967 · Sugar Research Foundation grant",
-    "defect": "2026 · Public school cafeteria guidelines",
+    "cause": "1967 Sugar Lobby Payoff",
+    "defect": "Fat-Free Chocolate Milk & Tripled Childhood Obesity",
     "image": "sugar.webp",
     "alt": "A hand pours sugar over stacks of dollar bills.",
     "preview": true,
-    "paragraphs": [],
-    "sources": []
+    "draft": true,
+    "paragraphs": [
+      "If you ever wondered how a country ended up banning whole milk in elementary schools while handing 7-year-olds a carton of liquid candy, stop blaming \"bad parenting\" and look at the receipt.",
+      "Back in the 1960s, the sugar industry had a public relations problem: early studies were starting to link sugar to heart disease. Instead of panicking, they did what any self-respecting cartel does—they bought some Harvard scientists.",
+      "## 1. Buy the science.",
+      "In 1967, the Sugar Research Foundation quietly paid three Harvard researchers the modern equivalent of **$50,000** to publish a review in the *New England Journal of Medicine*. Their assignment? Downplay the link between sugar and heart disease, and pin the entire blame on saturated fat. The funding was never disclosed.",
+      "## 2. Rewrite the rules.",
+      "It worked like a charm. By 1980, the federal government rolled out its first official Dietary Guidelines, telling Americans to fear fat like plutonium. Food corporations happily complied—stripping the fat out of everything and pumping in mountains of sugar and high-fructose corn syrup so it didn't taste like wet cardboard.",
+      "## 3. Ban the milk, keep the syrup.",
+      "Fast-forward to 2010. To fight childhood obesity, federal school lunch standards banned whole milk and 2% milk from public cafeterias because of the fat content. What *was* allowed? **Fat-free chocolate milk**—a beverage packing roughly 20+ grams of sugar per tiny carton. Because nothing fights obesity like a blood-sugar spike before third-period math.",
+      "## 4. Medicate the fallout.",
+      "Since the low-fat crusade began, U.S. childhood obesity rates have more than tripled. Now we feed kids government-approved sugar water at lunch, act shocked when they bounce off the walls, and slap an ADHD diagnosis on them by Tuesday.",
+      "For fifty grand, the sugar lobby got a 60-year monopoly on the American bloodstream. Honestly, it might be the greatest return on investment in corporate history."
+    ],
+    "receiptsTitle": "The Receipts",
+    "sources": [
+      {
+        "title": "The $50,000 Payoff",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27617709/",
+        "note": "Cristin E. Kearns et al., JAMA Internal Medicine (2016). The foundation approved the project in 1965. The authors report a $6,500 payment to two researchers, equivalent to $48,900 in 2016 dollars. The review appeared in the New England Journal of Medicine in 1967."
+      },
+      {
+        "title": "The Low-Fat Mandate",
+        "url": "https://www.dietaryguidelines.gov/sites/default/files/2019-05/1980%20DGA.pdf",
+        "note": "USDA and HHS, Dietary Guidelines for Americans (1980). The guidelines advised limiting both fat and sugar."
+      },
+      {
+        "title": "The Cafeteria Logic",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2012-01-26/pdf/2012-1010.pdf#page=8",
+        "note": "USDA’s 2012 rule implementing the Healthy, Hunger-Free Kids Act of 2010 allowed flavored fat-free milk and plain low-fat milk. A law signed January 14, 2026, restored whole and reduced-fat milk as options under the National School Lunch Program.",
+        "update": {
+          "title": "Read the 2026 law",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ69/pdf/PLAW-119publ69.pdf"
+        }
+      },
+      {
+        "title": "The Outcome",
+        "url": "https://www.cdc.gov/nchs/data/hestat/hestat112.pdf",
+        "note": "CDC National Center for Health Statistics, Table 1. Obesity prevalence among ages 2–19 rose from 5.2% in 1971–1974 to 21.1% in August 2021–August 2023. These data track prevalence and do not establish a cause or a link to ADHD."
+      }
+    ]
   },
   {
     "slug": "child-support",

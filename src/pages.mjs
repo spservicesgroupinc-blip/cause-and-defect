@@ -55,6 +55,15 @@ const link=(url,title)=>`<a class="more" href="${url}">${title} ${icon('arrow-ri
 const back=`<a class="back" href="/">${icon('arrow-left')} Front page</a>`
 const heading=(title,desc='')=>`${back}<h1>${escape(title)}</h1>${desc?`<p class="deck">${escape(desc)}</p>`:''}`
 const empty=(text,hidden=false)=>`<div id="empty" ${hidden?'hidden':''}><p>${text}</p>${link('/investigations/','Browse investigations')}</div>`
+function paragraph(text){
+ if(text.startsWith('## '))return `<h2>${escape(text.slice(3))}</h2>`
+ const body=escape(text).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\*([^*]+)\*/g,'<em>$1</em>')
+ return `<p>${body}</p>`
+}
+function receipt(src){
+ const anchor=record=>`<a href="${escape(record.url)}" rel="noopener noreferrer" target="_blank">${escape(record.title)} ${icon('arrow-up-right')}</a>`
+ return `<li>${src.url?anchor(src):escape(src.title)}${src.note?`<div>${escape(src.note)}</div>`:''}${src.update?anchor(src.update):''}</li>`
+}
 function article(s,stories){
  const next=stories.find(item=>item.slug===s.next)||(s.seriesPart&&stories.find(item=>item.seriesPart===s.seriesPart+1))
  const words=s.paragraphs.join(' ').trim().split(/\s+/).length
@@ -62,7 +71,7 @@ function article(s,stories){
  return `<article class="reader">${readingTime?'<div id="progress" aria-hidden="true"></div>':''}
   ${back}
   <div class="meta"><a href="/section/${s.section}/">${label(s)}</a><span>Chain #${escape(s.chain)} &nbsp;•&nbsp; ${metadata(s)}</span></div>
-  <h1>${headline(s)}</h1>
+  <h1${s.headline.length>95?' class="extended"':''}>${headline(s)}</h1>
   ${s.deck?`<p class="deck">${escape(s.deck)}</p>`:''}
   <div class="byline"><span>${s.draft?'Source review pending':s.preview?'Layout preview · Unverified example':escape([s.author,s.date].filter(Boolean).join(' · '))}</span>
   ${readingTime?`<div class="reading">${readingTime} <a href="#sources">${s.sources.length} sources ↓</a></div>`:''}
@@ -72,9 +81,9 @@ function article(s,stories){
   ${trail(s,true)}
   <div class="copy ${readingTime?'bodytext':''}">
    ${s.preview&&!s.draft?'<p class="notice">This sample headline shows the page layout. The reporting and source documents have not been published.</p>':''}
-   ${s.paragraphs.map(p=>p===s.pullQuote?`<p class="pullquote">${escape(p)}</p>`:`<p>${escape(p)}</p>`).join('')}
-   <aside id="sources"><h2>${icon('files')} No, seriously.</h2>
-   ${s.sources.length?`<ol>${s.sources.map(src=>!src.url?`<li>${escape(src.title)}</li>`:`<li><a href="${escape(src.url)}" rel="noopener noreferrer" target="_blank">${escape(src.title)} ${icon('arrow-up-right')}</a></li>`).join('')}</ol>`:'Primary sources will appear here.'}</aside>
+   ${s.paragraphs.map(p=>p===s.pullQuote?`<p class="pullquote">${escape(p)}</p>`:paragraph(p)).join('')}
+   <aside id="sources"><h2>${icon('files')} ${escape(s.receiptsTitle||'No, seriously.')}</h2>
+   ${s.sources.length?`<ol>${s.sources.map(receipt).join('')}</ol>`:'Primary sources will appear here.'}</aside>
    ${next?`<div class="domino"><b>See what this broke next ${icon('arrow-right')}</b><a href="${href(next)}">${escape(next.headline)}</a></div>`:link('/domino-chain/','Explore the Domino Chain')}
   </div>
  </article>`

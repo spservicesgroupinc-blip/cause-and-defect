@@ -15,7 +15,12 @@ for(const s of stories){
  ids.add(s.slug)
  if(!s.preview&&(!s.paragraphs.some(p=>p.trim())||!s.sources.length))throw Error('Published stories need text and sources')
  if(s.draft&&!s.preview)throw Error("Remove draft status and supply links before publishing")
- for(const src of s.sources)if(s.draft&&!src.url&&src.title)continue;else if(!src.title||!/^https?:$/.test(new URL(src.url).protocol))throw Error('Invalid source')
+ for(const src of s.sources){
+  if(s.draft&&!src.url&&src.title&&!src.update)continue
+  for(const link of src.update?[src,src.update]:[src]){
+   if(!link.title||!/^https?:$/.test(new URL(link.url).protocol))throw Error('Invalid source')
+  }
+ }
 }
 const rendered=pages(stories,settings)
 const out='dist/'

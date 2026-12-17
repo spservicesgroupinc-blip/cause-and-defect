@@ -2,7 +2,7 @@
 
 Cause & Defect is a mobile-first investigative publication. The static build includes section pages, article source notes, search, local bookmarks, offline reading, and generated social cards.
 
-**Editorial status** — The full auto-debt draft is public in this repository and appears in the build with its six unverified source notes. The archive includes four sample headlines. The tip and subscription forms are in preview mode.
+**Editorial status** — The auto-debt and sugar industry articles are public drafts. The sugar draft includes four annotated receipts and an update on school milk rules. The archive includes three sample headlines. The tip and subscription forms are in preview mode.
 
 ## Deploy on Vercel
 
@@ -29,7 +29,7 @@ If the preview is already running, just use `npm.cmd run build` after edits. Ref
 
 The editor can send a headline, a one-sentence summary, a section, the cause and outcome, the article text, and a list of document titles and direct links. Include a preferred image and credit, byline, date, and related story if available.
 
-To enter it directly, copy a record in [stories.json](content/stories.json). Put the lead first, then the feed in display order. Place the image in `assets/`. Use plain text in JSON strings. Use a separate entry in `paragraphs` for each paragraph.
+To enter it directly, copy a record in [stories.json](content/stories.json). Put the lead first, then the feed in display order. Place the image in `assets/`. Use plain text in JSON strings. Paragraphs support ## section headings, **bold** and *italic* text. Use a separate entry in `paragraphs` for each paragraph.
 
 | Field | What to enter |
 | --- | --- |
