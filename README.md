@@ -27,6 +27,8 @@ If the preview is already running, just use `npm.cmd run build` after edits. Ref
 
 ## Supply an article
 
+For new illustrations, follow the [artwork guide for agents](ARTWORK.md). It includes published examples, a reusable image prompt, export settings and mobile crop checks.
+
 The editor can send a headline, a one-sentence summary, a section, the cause and outcome, the article text, and a list of document titles and direct links. Include a preferred image and credit, byline, date, and related story if available.
 
 To enter it directly, copy a record in [stories.json](content/stories.json). Put the lead first, then the feed in display order. Place the image in `assets/`. Use plain text in JSON strings. Paragraphs support ## section headings, **bold** and *italic* text. Use a separate entry in `paragraphs` for each paragraph.
