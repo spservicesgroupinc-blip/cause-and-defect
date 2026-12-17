@@ -17,7 +17,7 @@ const sectionBar=active=>'<nav class="sections" aria-label="Sections">'+Object.e
 const actions=`<div class="actions"><a class="btn outline" href="/receipts/">Send receipts</a><a class="btn" href="/subscribe/">Subscribe</a></div>`
 const utilities=`<div class="tools"><a href="/search/" aria-label="Search">${icon('search')}<span>Search</span></a><a href="/saved/" aria-label="Saved stories">${icon('bookmark')}<span>Saved</span></a></div>`
 const header=active=>`<header>
-  <div class="utility"><div class="wrap"><time id="date"></time>${advisory}${utilities}</div></div>
+  <div class="utility"><div class="wrap"><time id="date"></time>${utilities}</div></div>
   <div class="wrap bar">${logo}<nav aria-label="Sections">${nav(active)}</nav>${actions}
     <div class="mobile">${utilities}<button aria-label="Menu" aria-expanded="false" aria-controls="menu" id="toggle">${icon('menu')}${icon('x')}</button></div>
   </div>
@@ -31,7 +31,7 @@ const image=(s,priority=false)=>`<img src="/assets/${escape(s.image)}" alt="${es
 const save=(s,compact=false)=>`<button class="save ${compact?'compact':''}" data-save="${s.slug}" aria-label="Save story" aria-pressed="false">${icon('bookmark')}<span>Save</span></button>`
 const headline=s=>s.highlight?escape(s.headline).replace(escape(s.highlight),`<mark>${escape(s.highlight)}</mark>`):escape(s.headline)
 const label=s=>escape(sections[s.section][0])
-const metadata=s=>s.draft?'Draft':s.preview?'Preview':`${s.verified?'Verified &nbsp;•&nbsp; ':''}${s.sources.length} primary source${s.sources.length===1?'':'s'}`
+const metadata=s=>s.draft?'Draft':s.preview?'Preview':`${s.verified?'Verified &nbsp;•&nbsp; ':''}${s.sources.length} source${s.sources.length===1?'':'s'}`
 const trail=(s,full=false)=>`<div class="trail ${full?'full':''}">
   <div>Cause${full?'':s.causeLabel?' '+escape(s.causeLabel):s.cause.match(/^\d{4}/)?' '+s.cause.slice(0,4):''}${full?`<strong>${escape(s.cause)}</strong>`:''}</div>
   <i></i><div>Defect${full?'':s.defectLabel?' '+escape(s.defectLabel):s.defect.match(/^\d{4}/)?' '+s.defect.slice(0,4):''}${full?`<strong>${escape(s.defect)}</strong>`:''}</div></div>`
@@ -85,7 +85,7 @@ function article(s,stories){
    ${s.paragraphs.map(p=>p===s.pullQuote?`<p class="pullquote">${escape(p)}</p>`:paragraph(p)).join('')}
    <aside id="sources"><h2>${icon('files')} ${escape(s.receiptsTitle||'No, seriously.')}</h2>
    ${s.sources.length?`<ol>${s.sources.map(receipt).join('')}</ol>`:'Primary sources will appear here.'}</aside>
-   ${next?`<div class="domino"><b>See what this broke next ${icon('arrow-right')}</b><a href="${href(next)}">${escape(next.headline)}</a></div>`:link('/domino-chain/','Explore the Domino Chain')}
+   ${next?`<div class="domino"><b>Next in the series ${icon('arrow-right')}</b><a href="${href(next)}">${escape(next.headline)}</a></div>`:link('/domino-chain/','Explore the Domino Chain')}
   </div>
  </article>`
 }
@@ -136,7 +136,7 @@ ${story?.preview||(!story&&!stories.some(s=>!s.preview))?'<meta name="robots" co
  add('/receipts/','Send receipts',form(true,settings.receiptsEndpoint))
  add('/subscribe/','Subscribe',form(false,settings.subscribeEndpoint))
  add('/about/','The Ground Rules',back+rules+link('/domino-chain/','Explore the Domino Chain'))
- add('/domino-chain/','The Domino Chain',heading('The Domino Chain','A four-part investigation from family court to the classroom and beyond.')+series(list,link))
+ add('/domino-chain/','The Domino Chain',heading('The Domino Chain','Four ways adults put childhood on a worksheet, from counting overnights to booking a slot for free speech.')+series(list,link))
  add('/404.html','Page missing',heading('Page missing','We couldn’t find this page.')+link('/','Back to the front page'))
  return pages
 }

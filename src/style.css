@@ -27,7 +27,6 @@ em{font:italic 18px/1.3 var(--serif)}
 .utility .wrap,.bar,.tools,.bar nav,.actions,.mobile,.row,.sectionbar,.cardline,.byline,.seriesbar,footer .wrap,footer nav,#menu .actions{display:flex;align-items:center;justify-content:space-between}
 .utility,.meta,.trail,.smallchain,.cardline,.back,.more,.byline,.seriesbar b,.stages b,.domino b,.advisory{font:500 12px/1.45 var(--mono);letter-spacing:.035em;text-transform:uppercase}
 .utility{font-size:11px}
-.utility .wrap{display:grid;grid-template-columns:1fr auto 1fr}
 .tools{justify-self:end;gap:19px}
 .tools a{gap:7px}
 .tools svg{height:16px;width:16px}
@@ -116,7 +115,7 @@ aside a svg{vertical-align:middle}
 .rules{margin-top:24px}
 .rules + .more{display:flex;width:fit-content;margin:auto}
 .stages{max-width:760px;margin-top:42px;border-left:2px dotted var(--red)}
-.stages section{padding-left:30px;position:relative}
+.stages section{padding:0 0 34px 30px;position:relative}
 .stages section:before{position:absolute;left:-7px;top:6px;content:'';background:var(--red);border-radius:50%;width:12px;height:12px}
 .stages h3{margin-top:16px}
 .stages p{margin:6px 0 14px}
@@ -144,11 +143,10 @@ form .btn{justify-self:start;gap:18px}
  .bar{gap:12px}
  .logo{font-size:25px}
  .actions .btn{padding-inline:10px}
- .utility .advisory{font-size:10px}
  .lead h1{font-size:4.9vw}
 }
 @media(max-width:1050px){
- .bar nav,.bar>.actions,.utility .tools{display:none}
+ .bar nav,.bar>.actions,.utility{display:none}
  .mobile{display:flex;gap:14px}
  .mobile button,.mobile a{width:44px}
  .mobile .tools{gap:0}
@@ -156,7 +154,6 @@ form .btn{justify-self:start;gap:18px}
  .mobile svg{width:21px;height:21px}
  .bar{padding:12px 0}
  .logo{font-size:32px}
- .utility .wrap{display:flex;padding:9px 0}
  #menu{display:block;border-top:1px solid}
  #menu nav{display:grid;padding:8px 0 20px}
  #menu nav>a{padding:11px 0;border-bottom:1px solid #ccc}
@@ -173,9 +170,6 @@ form .btn{justify-self:start;gap:18px}
 }
 @media(max-width:760px){
  .wrap{width:90%}
- .utility time{display:none}
- .utility .wrap{justify-content:center;text-align:center}
- .utility .advisory{display:block;margin:auto;font-size:10px;letter-spacing:.035em;text-wrap:balance}
  .logo{font-size:clamp(20px,6.25vw,32px)}
  .mobile{gap:0;margin-right:-8px}
  .bar{padding:8px 0;gap:0}
@@ -266,9 +260,7 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  .sections a:focus-visible{outline-offset:-3px}
  .sections a[aria-current]{color:#bc1c21}
  #menu:not([hidden])+.sections{display:none}
- .utility .wrap{padding-block:0}
  .bar{padding:7px 0}
- .utility .advisory{display:flex}
  .mobile button,.mobile a{width:44px}
  .reader .meta{margin:0 0 11px}
  .reader .meta a{padding:0}
@@ -281,7 +273,6 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  .mobile{margin-right:-10px}
  .bar .logo{min-width:0;max-width:calc(100% - 124px)}
  .logo img{max-width:100%}
- .utility .advisory{font-size:10px;line-height:1.35;max-width:46ch}
  .lead.long h1{font-size:clamp(34px,9.65vw,52px);text-wrap:balance}
  .lead.long p{font-size:clamp(16px,3.9vw,18px);line-height:1.45}
  .lead .meta{flex-wrap:wrap;font-size:clamp(9.5px,2.6vw,12px)}

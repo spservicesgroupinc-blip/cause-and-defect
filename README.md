@@ -2,7 +2,7 @@
 
 Cause & Defect is a mobile-first investigative publication. The static build includes section pages, article source notes, search, local bookmarks, offline reading, and generated social cards.
 
-**Editorial status** — The Fort Wayne, auto-debt and sugar industry articles are public drafts. The Fort Wayne article leads the homepage and has four annotated receipt groups. The sugar draft includes four annotated receipts and an update on school milk rules. The archive includes three sample headlines. The tip and subscription forms are in preview mode.
+The site contains nine short articles with linked receipts, including the four-part Domino Chain. The tip and subscription forms are still in preview mode.
 
 ## Deploy on Vercel
 
@@ -57,4 +57,4 @@ Once the first article is published, the build automatically excludes the sample
 
 The build produces the static site in `dist/`, including the manifest, worker, icons and social preview images. Host that folder at the root of an HTTPS origin with directory index support. The included preview server is local only. The fallback URL assumes causeanddefect.com. The repository does not configure domain ownership or live form services.
 
-The Ground Rules, advisory and four-part outline are in `src/series.mjs`. The outline uses research questions pending the finished reporting. The illustrations are AI-generated editorial artwork, separate from evidence. Newsreader, Inter and JetBrains Mono are served locally. Their licenses and the Lucide icon license are included in the build.
+The Ground Rules, advisory and four-part outline are in `src/series.mjs`. The four series entries use the seriesPart values in stories.json. The illustrations are AI-generated editorial artwork, separate from evidence. Newsreader, Inter and JetBrains Mono are served locally. Their licenses and the Lucide icon license are included in the build.

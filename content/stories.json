@@ -1,228 +1,397 @@
 [
   {
-    "slug": "fort-wayne-remote-workers",
     "section": "local",
-    "headline": "Fort Wayne Spends $125 Million to Lure Remote Workers Into 186 Days of Clouds and Miserable Faces",
-    "highlight": "$125 Million",
-    "chain": "06",
-    "cause": "$125M+ Civic PR Blitz",
-    "defect": "$100k Transplants Surrounded by People Who Forgot How to Smile",
-    "causeLabel": "$125M+",
-    "defectLabel": "186 cloudy days",
     "image": "fort-wayne.webp",
     "alt": "A frowning newcomer wearing a smiley-face pin stands under an umbrella beside the Fort Wayne skyline.",
-    "preview": true,
-    "draft": true,
-    "paragraphs": [
-      "Fort Wayne economic officials are popping champagne over eight straight years of positive migration—mostly because the out-of-state remote workers who fell for the brochure haven't figured out how to break their lease yet.",
-      "Borrowing from the classic 1960s sugar-and-tobacco PR playbook, Northeast Indiana has quietly dropped more than **$125 million** in public-private funds to convince high-earning taxpayers that Allen County is a warm, vibrant oasis.",
-      "## 1. The $125 million bait.",
-      "The slush fund is impressive: $95 million from state READI grants, $30 million for a regional development commission that literally bankrolls social-media \"ambassadors,\" $3.18 million a year in county room taxes, and a $1.5 million MakeMyMove match. The goal? Bribe $100k-a-year remote workers to move here with affordability, a free museum pass, and invites to a networking mixer called *Meet Me @ 5:05*.",
-      "## 2. Miserable faces and zero waves.",
-      "What the glossy brochure leaves out is that once you unpack, you join a metro where **89.4% of commuters drive**—in a state tied for **#7 worst in America for confrontational driving**. Worse, everyone looks utterly miserable. People here genuinely do not know how to smile and wave. Lift two fingers off your steering wheel or crack a smile at a four-way stop, and locals stare straight ahead with the dead-eyed scowl of someone who just got audited by the IRS.",
-      "## 3. Six months of gray and a locked front door.",
-      "It isn’t personal; it’s just meteorology and math. NOAA ranks Fort Wayne the **9th gloomiest city in America**, serving up 186 cloudy days a year and a blistering 3.0 hours of daily sunlight in December. Meanwhile, 88% of urban residents lived in the exact same house last year. Every adult friend group was legally sealed in 4th grade, leaving locals with zero biological urge to move a facial muscle for a stranger from Oregon.",
-      "## 4. The official verdict: \"Fine, I guess.\"",
-      "Even Allen County’s own 2025 survey couldn’t fake a smile. Only **21%** rated community openness highly, **55%** admitted they have few or no close friends nearby, and WalletHub’s 2026 Happiest Cities index parked Fort Wayne at a thrilling **132nd out of 182**.",
-      "Still, civic boosters aren't backing down. For a few thousand bucks in relocation perks and a free museum pass, you too can experience the timeless Midwest magic of squinting through gray December sleet on Coldwater Road, surrounded by miserable faces who wouldn't wave if your bumper was on fire."
-    ],
+    "chain": "06",
+    "preview": false,
     "receiptsTitle": "The Receipts",
+    "slug": "fort-wayne-remote-workers",
+    "headline": "Northeast Indiana Gets $125 Million. Fort Wayne Throws In 186 Cloudy Days.",
+    "highlight": "$125 Million",
+    "deck": "The relocation package includes an invitation to Meet Me at 5:05. At 5:06, everybody leaves to pick up their kids.",
+    "cause": "$95 million in READI grants plus a $30 million regional plan",
+    "defect": "A new resident still has to find somebody to help move a couch",
+    "causeLabel": "$125M",
+    "defectLabel": "186 cloudy days",
+    "paragraphs": [
+      "Welcome to Fort Wayne. You can afford a house here, which is great, because you’re going to be spending a shitload of time in it.",
+      "Allen County posted eight straight years of positive domestic migration through 2024. Somewhere on Coldwater Road, a man from Oregon is still holding two fingers off his steering wheel, waiting for somebody to wave back.",
+      "## The welcome package",
+      "Northeast Indiana landed **$50 million** in the first round of READI grants, **$45 million** in the second, and a separate **$30 million** for a regional plan. That money covers things like housing and workforce development. Nobody spent $125 million getting Greg from Portland to move here.",
+      "Greg got a month of family membership at the Fort Wayne Museum of Art and an invitation to *Meet Me at 5:05*. Those are actual relocation perks.",
+      "Greg is self-employed. He moved halfway across the country to escape networking events.",
+      "## Mostly cloudy with a chance of Euchre",
+      "Move.org lists **186 cloudy days** a year. In a 2025 survey of Allen County adults ages 20 to 40, just 21% rated openness highly. Asked how many close friends lived in their community, 39% said a few. Another 16% said none.",
+      "That’s 55% with a thin local bench on the day a sectional arrives.",
+      "Greg finally got invited to play Euchre. He’s the fourth.",
+      "Nobody tell him what happened to the third."
+    ],
     "sources": [
       {
-        "title": "The $125M+ Stack",
+        "title": "Northeast Indiana’s two READI awards",
         "url": "https://neindiana.com/blog/northeast-indiana-rda-update/",
-        "claim": "$50M READI 1.0, $45M READI 2.0, $30M NEISDC regional plan, $1.5M MakeMyMove match, $3.18M/yr Visit Fort Wayne room tax, and a $300k city marketing contract (2024).",
-        "note": "The $95M in READI awards and the $30M commission plan cover regional development, including housing and workforce projects. The records do not establish $125M in city spending on remote-worker recruitment. The match, tax and contract amounts still need documentation.",
+        "note": "The region received $50 million in 2021 and $45 million in 2024.",
         "update": {
-          "title": "Indiana budget agenda, page 4",
+          "title": "Indiana’s separate $30 million regional plan",
           "url": "https://www.in.gov/sba/files/April-2024-State-Budget-Committee-Agenda.pdf#page=4"
-        },
-        "links": [
-          {
-            "title": "Relocation benefits",
-            "url": "https://www.makemymove.com/get-paid/northeast-indiana"
-          },
-          {
-            "title": "Allen County migration through 2024",
-            "url": "https://www.greaterfortwayneinc.com/news/domestic-migration-2025/"
-          }
-        ]
-      },
-      {
-        "title": "The Commute",
-        "claim": "89.4% vehicle commute share; Indiana tied #7 worst for confrontational driving.",
-        "note": "The commute percentage and the tie need confirmation. This 2024 summary lists Indiana eighth.",
-        "update": {
-          "title": "2024 driving survey summary",
-          "url": "https://www.carriermanagement.com/news/2024/07/26/264762.htm"
         }
       },
       {
-        "title": "The Weather & Cliques",
+        "title": "Greater Fort Wayne Inc. migration figures",
+        "url": "https://www.greaterfortwayneinc.com/news/domestic-migration-2025/",
+        "note": "The eight-year run refers to net domestic migration in Allen County through 2024."
+      },
+      {
+        "title": "MakeMyMove relocation benefits",
+        "url": "https://www.makemymove.com/get-paid/northeast-indiana",
+        "note": "The program lists the museum membership and the networking invitation. Greg is fictional."
+      },
+      {
+        "title": "Move.org’s cloud cover table",
         "url": "https://www.move.org/gloomiest-cities-in-the-us/",
-        "claim": "NOAA data (9th gloomiest U.S. city, 186 cloudy days/yr); 2024 U.S. Census (88% residential stability).",
-        "note": "Move.org lists 186 cloudy days and places Fort Wayne 47th in its table using NOAA data. The ninth-place attribution, December sunshine figure and residential stability rate need confirmation."
+        "note": "Fort Wayne’s row lists 186 cloudy days."
       },
       {
-        "title": "The Reality Check",
+        "title": "2025 Soul of the Community report",
         "url": "https://assets.ylni.org/media/YLNI-CFGFW_Soul-of-the-Community-Report_2025_web_single.pdf?v=1760370097",
-        "claim": "2025 Allen County Soul of the Community survey (21% openness, 55% few/no close friends); WalletHub 2026 Happiest Cities (#132 of 182).",
-        "note": "The survey covered 413 Allen County residents ages 20–40. Of those surveyed, 21% rated openness highly, and 39% reported a few close friends in their community while 16% reported none.",
-        "update": {
-          "title": "WalletHub’s 2026 city rankings",
-          "url": "https://wallethub.com/edu/happiest-places-to-live/32619"
-        }
+        "note": "SurveyUSA interviewed 413 Allen County residents ages 20 to 40. See pages 8 and 20 for openness and friendships."
       }
     ]
   },
   {
-    "slug": "assembly-line",
     "section": "local",
-    "headline": "Henry Ford Got His Assembly Line. You Got a $740 Monthly Payment.",
-    "highlight": "$740",
-    "deck": "How we turned kids into assembly-line workers, bulldozed the country into a giant strip-mall parking lot, and engineered a nationwide rage disorder—all on a 72-month payment plan.",
-    "chain": "05",
-    "cause": "1913 Assembly-Line Schooling & Auto Lobbying",
-    "defect": "$1.6 Trillion in Auto Debt, Parking-Lot Sprawl & Daily Road Rage",
-    "defectLabel": "$1.6 trillion",
     "image": "traffic.webp",
     "alt": "A vintage car above a highway packed with traffic.",
-    "preview": true,
-    "draft": true,
-    "paragraphs": [
-      "If you have ever sat behind a 2019 Honda Odyssey at a green light for four full seconds and genuinely wondered if you could get away with vehicular manslaughter, congratulations: you are functioning exactly as designed.",
-      "Modern society loves to blame your simmering, baseline fury on \"stress,\" \"mental health,\" or \"not downloading enough mindfulness apps.\" Nobody wants to admit that half the country is permanently one missed turn signal away from a felony because we spent the last century engineering the most expensive, rage-inducing hamster wheel in human history.",
-      "It is a closed loop of pure industrial irony. We built a public school system to train children to obey factory bells so they could build cars. Then we ripped out every other way to get around so they would have to buy those cars. Then we paved over the entire country so those cars would have somewhere to sit. And now you work forty hours a week to pay off a depreciating steel box that you use to sit motionless in concrete traffic, sweating through your shirt and wishing death upon strangers.",
-      "Henry Ford got his assembly line. You got a $740 monthly payment and high blood pressure.",
-      "To understand why you are currently screaming at a guy in a lifted Ram 1500, you have to go back to the early 1900s. Industrialists had a problem: they had shiny new factories, including Henry Ford’s moving assembly line, and they needed millions of humans who wouldn't wander off, ask questions, or lose their minds doing the exact same repetitive task for ten hours a day.",
-      "Enter the architects of the modern American public school system. Early education reformers—most famously Stanford dean Ellwood Cubberley in 1916—weren't subtle about the mission. They openly compared schools to factories where raw materials (your kids) were to be stamped, shaped, and standardized into finished products for the industrial economy.",
-      "So we put children in neat rows. We trained them to ask permission to use the bathroom. We conditioned them to start and stop thinking at the sound of a literal factory bell. Thirteen years of institutional obedience later, out popped a fresh batch of compliant workers, ready to clock in, bolt bumpers onto chassis, and cash a paycheck.",
-      "Once American factories were churning out millions of cars, the auto industry hit a snag: people already lived in walkable towns with streetcars and trains. If you can walk three blocks to the butcher, you don't really need to take out a loan for a Ford.",
-      "That problem was solved with impressive efficiency. In the 1930s and 40s, a holding company backed by General Motors, Firestone Tire, and Standard Oil—National City Lines—bought up private streetcar systems across dozens of American cities and systematically replaced them with buses. It was so blatant that the federal government actually convicted them of antitrust conspiracy in 1949. Their punishment? A fine of $5,000 for the corporations and $1 for the executives. Truly, justice was served.",
-      "Seven years later, Congress passed the 1956 Federal-Aid Highway Act, pouring billions of taxpayer dollars into carving massive concrete chutes straight through the middle of American neighborhoods. Walkable downtowns were gutted. Suburbs sprawled outward. Suddenly, owning a car wasn't a luxury or a hobby—it was a mandatory subscription fee just to buy a gallon of milk.",
-      "Once everyone was forced to drive everywhere, city planners panicked: Where do we put all these cars?",
-      "Their brilliant solution was minimum parking mandates—local zoning laws that legally force every strip mall, grocery store, apartment complex, and Taco Bell to build massive, sprawling seas of asphalt to accommodate the absolute busiest shopping day of the year, like Black Friday.",
-      "The result is the breathtaking architectural masterpiece you see out your windshield today. The United States now has an estimated two billion parking spaces for roughly 280 million cars. That is about seven parking spots for every single vehicle in the country. We didn't build a nation with parking lots; we built a giant, sun-baked parking lot and sprinkled a few Applebee’s in the middle of it.",
-      "Because everything is separated by acres of dead concrete, you can't walk anywhere even if you wanted to. Want to go from Target to the Home Depot right next door? You're getting back in the car, waiting through three stoplights, and risking a fender bender just to cross 400 yards of asphalt.",
-      "Which brings us to you, right now, gripping your steering wheel like it owes you money.",
-      "The average new car in America now costs around $48,000. Americans are currently sitting on more than $1.6 trillion in auto loan debt—money borrowed at 7% to 10% interest to buy an asset that loses value the second you drive it off the lot. You spend a massive chunk of your waking life at a job you barely tolerate just to make the payments, buy the gas, and pay the insurance on the machine required to get you to that job.",
-      "And what is your reward for financing this financial anchor? You get to spend over 50 hours a year trapped in gridlock, breathing exhaust, watching your life tick away at 4 miles per hour. According to traffic safety studies, the vast majority of American drivers admit to experiencing road rage or aggressive driving—yelling, tailgating, cutting people off—because trapping a primate in a metal cage and blocking its movement is a textbook recipe for a nervous breakdown.",
-      "We trained twelve generations to sit still and obey bells so they could build cars, demolished their towns so they had to buy them, paved over the landscape so they could park them, and then acted confused when everyone turned into a miserable, medicated bastard.",
-      "Now quit reading this on your phone—the light turned green two seconds ago, and the guy behind you is about to lose his mind.",
-      "Because none of this is actually satire."
-    ],
-    "sources": [
-      {
-        "title": "The Factory School Blueprint: Ellwood P. Cubberley, Public School Administration (1916). Cubberley explicitly framed public schools as industrial factories designed to mold children into standardized economic outputs."
-      },
-      {
-        "title": "The Streetcar Antitrust Conviction: United States v. National City Lines, Inc. (1949). GM, Firestone, and Standard Oil were convicted of conspiring to monopolize the sale of buses and supplies to transit systems across the U.S. (and fined a whopping $5,000 per corporation)."
-      },
-      {
-        "title": "The Highway Takeover: Federal-Aid Highway Act of 1956 (Public Law 84-627), which funded the 41,000-mile Interstate Highway System and accelerated suburban car dependency."
-      },
-      {
-        "title": "The Parking Lot Nation: Urban planning research (including Donald Shoup’s The High Cost of Free Parking and Mortgage Bankers Association/urban land estimates) places the U.S. total at roughly 1.5 to 2 billion parking spaces—far outnumbering the ~280 million registered vehicles."
-      },
-      {
-        "title": "The Debt Trap: Federal Reserve Bank of New York Quarterly Report on Household Debt and Credit, tracking U.S. auto loan balances surpassing $1.6 trillion."
-      },
-      {
-        "title": "The Rage & Gridlock: INRIX Global Traffic Scorecard (documenting 40–50+ hours lost annually per U.S. driver in congestion) and AAA Foundation for Traffic Safety surveys showing nearly 80% of drivers expressing significant anger, aggression, or road rage behind the wheel."
-      }
-    ],
-    "pullQuote": "Henry Ford got his assembly line. You got a $740 monthly payment and high blood pressure."
-  },
-  {
-    "slug": "sugar-research",
-    "section": "food-pharma",
-    "headline": "Sugar Industry Pays Scientists $50,000 to Blame Fat; Sixty Years Later, Schools Serve Kids Chocolate Milk to Fight Obesity",
-    "highlight": "$50,000",
-    "chain": "01",
-    "cause": "1967 Sugar Lobby Payoff",
-    "defect": "Fat-Free Chocolate Milk & Tripled Childhood Obesity",
-    "image": "sugar.webp",
-    "alt": "A hand pours sugar over stacks of dollar bills.",
-    "preview": true,
-    "draft": true,
-    "paragraphs": [
-      "If you ever wondered how a country ended up banning whole milk in elementary schools while handing 7-year-olds a carton of liquid candy, stop blaming \"bad parenting\" and look at the receipt.",
-      "Back in the 1960s, the sugar industry had a public relations problem: early studies were starting to link sugar to heart disease. Instead of panicking, they did what any self-respecting cartel does—they bought some Harvard scientists.",
-      "## 1. Buy the science.",
-      "In 1967, the Sugar Research Foundation quietly paid three Harvard researchers the modern equivalent of **$50,000** to publish a review in the *New England Journal of Medicine*. Their assignment? Downplay the link between sugar and heart disease, and pin the entire blame on saturated fat. The funding was never disclosed.",
-      "## 2. Rewrite the rules.",
-      "It worked like a charm. By 1980, the federal government rolled out its first official Dietary Guidelines, telling Americans to fear fat like plutonium. Food corporations happily complied—stripping the fat out of everything and pumping in mountains of sugar and high-fructose corn syrup so it didn't taste like wet cardboard.",
-      "## 3. Ban the milk, keep the syrup.",
-      "Fast-forward to 2010. To fight childhood obesity, federal school lunch standards banned whole milk and 2% milk from public cafeterias because of the fat content. What *was* allowed? **Fat-free chocolate milk**—a beverage packing roughly 20+ grams of sugar per tiny carton. Because nothing fights obesity like a blood-sugar spike before third-period math.",
-      "## 4. Medicate the fallout.",
-      "Since the low-fat crusade began, U.S. childhood obesity rates have more than tripled. Now we feed kids government-approved sugar water at lunch, act shocked when they bounce off the walls, and slap an ADHD diagnosis on them by Tuesday.",
-      "For fifty grand, the sugar lobby got a 60-year monopoly on the American bloodstream. Honestly, it might be the greatest return on investment in corporate history."
-    ],
+    "chain": "05",
+    "preview": false,
     "receiptsTitle": "The Receipts",
+    "slug": "assembly-line",
+    "headline": "Henry Ford Built a Car in 90 Minutes. You’re Paying $767 a Month to Sit Still.",
+    "highlight": "$767",
+    "deck": "A century of automotive innovation has given us heated seats, adaptive cruise control and the ability to watch a pedestrian beat us to Chipotle.",
+    "cause": "1913 · Ford’s moving assembly line",
+    "defect": "$1.66 trillion in U.S. auto loan balances at the end of 2025",
+    "defectLabel": "$1.66 trillion",
+    "paragraphs": [
+      "The light turns green. The Honda Odyssey in front of you doesn’t move. By the fourth second, you’ve developed some fairly extreme views on who should be allowed to reproduce.",
+      "Take a breath. You have nowhere to be. The guy in the Odyssey is going to the same damn office park.",
+      "## We got the moving part backward",
+      "In 1913, Ford put the moving assembly line to work at Highland Park. The car came to the workers. Eventually, they could build a Model T in **90 minutes**.",
+      "Today the workers come to the car. Every morning, in the dark, carrying a travel mug and a little Tupperware coffin full of leftover chicken.",
+      "In the last quarter of 2025, Experian put the average monthly payment on a new vehicle loan at **$767**. Keep that up for a year and you’ve spent **$9,204** before gas, insurance or the mysterious orange light shaped like a submarine.",
+      "## The annual performance review",
+      "By year’s end, Americans owed **$1.66 trillion** on auto loans.",
+      "Consider what your car actually did today. It took you to work, sat outside for eight hours and took you home. You did the same commute, worked the entire shift and still had to pay the son of a bitch.",
+      "The light’s green again.",
+      "That was you this time."
+    ],
     "sources": [
       {
-        "title": "The $50,000 Payoff",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/27617709/",
-        "note": "Cristin E. Kearns et al., JAMA Internal Medicine (2016). The foundation approved the project in 1965. The authors report a $6,500 payment to two researchers, equivalent to $48,900 in 2016 dollars. The review appeared in the New England Journal of Medicine in 1967."
+        "title": "Ford’s history of the moving assembly line",
+        "url": "https://corporate.ford.com/articles/history/moving-assembly-line/",
+        "note": "Ford dates the Highland Park change to 1913 and describes the 90-minute Model T build."
       },
       {
-        "title": "The Low-Fat Mandate",
-        "url": "https://www.dietaryguidelines.gov/sites/default/files/2019-05/1980%20DGA.pdf",
-        "note": "USDA and HHS, Dietary Guidelines for Americans (1980). The guidelines advised limiting both fat and sugar."
+        "title": "Experian’s Q4 2025 auto finance report",
+        "url": "https://www.experian.com/blogs/insights/adapting-to-change-subprime-borrowers-re-entered-the-market-in-q4-2025/",
+        "note": "The new-vehicle loan payment averaged $767. Twelve payments at that rate total $9,204."
       },
       {
-        "title": "The Cafeteria Logic",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2012-01-26/pdf/2012-1010.pdf#page=8",
-        "note": "USDA’s 2012 rule implementing the Healthy, Hunger-Free Kids Act of 2010 allowed flavored fat-free milk and plain low-fat milk. A law signed January 14, 2026, restored whole and reduced-fat milk as options under the National School Lunch Program.",
-        "update": {
-          "title": "Read the 2026 law",
-          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ69/pdf/PLAW-119publ69.pdf"
-        }
-      },
-      {
-        "title": "The Outcome",
-        "url": "https://www.cdc.gov/nchs/data/hestat/hestat112.pdf",
-        "note": "CDC National Center for Health Statistics, Table 1. Obesity prevalence among ages 2–19 rose from 5.2% in 1971–1974 to 21.1% in August 2021–August 2023. These data track prevalence and do not establish a cause or a link to ADHD."
+        "title": "New York Fed household debt report",
+        "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/pdf/hhdc_2025q4.pdf#page=2",
+        "note": "Page 2 gives the national auto loan balance at the end of 2025."
       }
     ]
   },
   {
-    "slug": "child-support",
+    "section": "food-pharma",
+    "image": "sugar.webp",
+    "alt": "A hand pours sugar over stacks of dollar bills.",
+    "chain": "01",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "sugar-research",
+    "headline": "The Sugar Lobby Paid $6,500 for a Review. Fat Had a Very Bad Year.",
+    "highlight": "$6,500",
+    "deck": "A Harvard paper, a missing disclosure and the strange legal career of chocolate milk.",
+    "cause": "1965 · Sugar Research Foundation funds a Harvard review",
+    "defect": "1967 · The paper runs without disclosing the sponsor",
+    "paragraphs": [
+      "Imagine your spouse hires two private investigators to find out who’s been screwing the neighbor. You get to pick the evidence, read the report before it goes out and leave your name off the invoice.",
+      "Congratulations. You’re ready to fund a literature review.",
+      "## A sweet little arrangement",
+      "In 1965, the Sugar Research Foundation backed a Harvard project on diet and heart disease. It paid two researchers **$6,500**, worth about **$48,900 in 2016 dollars**.",
+      "The foundation supplied papers and saw drafts. The review appeared in the *New England Journal of Medicine* in 1967. It emphasized fat and cholesterol, played down the evidence against sugar and left out the part about who picked up the check.",
+      "## Meanwhile, in the lunch line",
+      "The first federal dietary guidelines in 1980 told people to go easy on both fat and sugar. By 2012, the federal school lunch rule had produced a particularly American scene.",
+      "Plain whole milk? Out.",
+      "Fat-free chocolate milk? Come on in, you skinny little bastard.",
+      "In January 2026, a new law let schools offer whole and reduced-fat milk at lunch again.",
+      "Just imagine explaining that legislative victory to a cow.",
+      "She made the stuff right the first time."
+    ],
+    "sources": [
+      {
+        "title": "Kearns, Schmidt and Glantz, JAMA Internal Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27617709/",
+        "note": "Their 2016 analysis reconstructs Project 226, the payment, the sponsor’s role and the undisclosed funding.",
+        "update": {
+          "title": "Read the full paper and payment history",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/"
+        }
+      },
+      {
+        "title": "1980 Dietary Guidelines for Americans",
+        "url": "https://www.dietaryguidelines.gov/sites/default/files/2019-05/1980%20DGA.pdf",
+        "note": "The original recommendations addressed both fat and sugar."
+      },
+      {
+        "title": "USDA’s 2012 school meal rule",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2012-01-26/pdf/2012-1010.pdf#page=8",
+        "note": "The rule allowed unflavored low-fat milk and flavored or unflavored fat-free milk."
+      },
+      {
+        "title": "Whole Milk for Healthy Kids Act",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ69/pdf/PLAW-119publ69.pdf",
+        "note": "Signed January 14, 2026. Section 2 restored whole and reduced-fat options in the National School Lunch Program."
+      }
+    ]
+  },
+  {
     "section": "family",
-    "headline": "Family Court Awards Mom Default Custody, Dad Default Invoice, and Calls It \"Best Interest of the Child\"",
-    "chain": "02",
-    "cause": "Custody arrangements",
-    "defect": "Child support orders",
     "image": "court.webp",
     "alt": "A judge’s gavel over stacks of money.",
-    "preview": true,
-    "paragraphs": [],
-    "sources": []
+    "chain": "02",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "child-support",
+    "seriesPart": 1,
+    "headline": "Indiana Family Court Math Discovers the Cost of Dinner on Night 52",
+    "highlight": "Night 52",
+    "deck": "On the 51st overnight, the kid apparently photosynthesizes.",
+    "cause": "Indiana ties a standard support credit to annual overnights",
+    "defect": "One more night changes both numbers in the table",
+    "paragraphs": [
+      "Here’s a fun activity for two people who couldn’t agree on a thermostat. Give them a calendar, a financial incentive and a child who occasionally throws up at midnight.",
+      "Indiana’s child support guidelines contain a parenting time table. Find the row for **1 to 51 overnights** a year. Both figures are **0.000**.",
+      "Now go down one row. At **52 to 55 overnights**, the figures become 0.063 and 0.011.",
+      "Somewhere between Sunday dinner and Monday breakfast, the state has detected a grocery bill.",
+      "## Please retain the vomit receipt",
+      "The table helps calculate a credit for parenting expenses. The court can account for circumstances like long-distance parenting or an infant’s schedule. And the guideline specifically rules out putting a kid in a bed just to collect the credit.",
+      "Good. Anybody running a bed-and-breakfast scam out of a twin bed with Paw Patrol sheets deserves the audit.",
+      "But picture Dad cooking dinner, drilling spelling words and washing a Little League uniform at 10 p.m. The kid heads home before bed. Dad has done the whole evening shift and clocked zero overnights.",
+      "Got a problem with the schedule? Indiana says the prosecutor’s child support office can’t handle parenting-time disputes.",
+      "Of course. The department that needs to know exactly how often you see your kid would like you to stop calling about how often you see your kid."
+    ],
+    "sources": [
+      {
+        "title": "Indiana Child Support Guideline 6",
+        "url": "https://rules.incourts.gov/Content/child-support/guideline6/current.htm",
+        "note": "Table PT lists the overnight ranges and both factors. The commentary covers actual care, distance and younger children. The factors are inputs to a worksheet."
+      },
+      {
+        "title": "Indiana Department of Child Services",
+        "url": "https://www.in.gov/dcs/child-support/about-us/",
+        "note": "The county prosecutor’s support office handles support matters. Custody and parenting-time disputes fall outside its role."
+      }
+    ]
   },
   {
-    "slug": "housing-costs",
     "section": "local",
-    "headline": "City Pays Consultant $400,000 to Discover Why Nobody Can Afford Rent, Raises Property Taxes to Cover Invoice",
+    "image": "house.webp",
+    "alt": "A suburban house wrapped in an enormous receipt.",
     "chain": "03",
-    "cause": "Housing study",
-    "defect": "Property tax bill",
-    "image": "city.webp",
-    "alt": "A city hall dome against a rising red line.",
-    "preview": true,
-    "paragraphs": [],
-    "sources": []
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "housing-costs",
+    "headline": "New York Finds Room for Two Cars Where You Were Hoping to Live",
+    "deck": "At $67,500 per underground space, the Corolla has a better real estate agent than you do.",
+    "highlight": "Two Cars",
+    "cause": "Off-street parking requirements for new housing",
+    "defect": "A pair of parking spaces takes up nearly a studio apartment",
+    "paragraphs": [
+      "Congratulations on your new place. It’s dry, it’s close to the subway and it has a private entrance that opens when you press a little button.",
+      "Unfortunately, the lease requires you to be a Honda.",
+      "## A charming two-car with exposed concrete",
+      "In its pitch to change parking rules, New York City’s planning department estimated that an underground parking space cost **$67,500** to build on average. Two spots occupied nearly as much space as a studio apartment.",
+      "That’s **$135,000** to tuck in a pair of cars. Neither one has a job. One of them has been leaking steadily since March.",
+      "The expensive part was the mandate. In places where the zoning rules required spaces, a builder could have a building full of subway riders and still need to figure out where to put their imaginary Subarus.",
+      "## The tenant finally gets a break",
+      "New York rolled back parking requirements in three tiers. In the covered Inner Transit Zone districts, new apartments created after December 5, 2024, can go up without mandatory parking.",
+      "Developers can still build a garage. They just have to decide whether somebody actually wants one.",
+      "It’s a radical approach to housing. Next they’ll ask the people who live upstairs if they want a fucking window."
+    ],
+    "sources": [
+      {
+        "title": "NYC Planning’s parking cost estimates",
+        "url": "https://www.nyc.gov/assets/planning/download/pdf/plans-studies/city-of-yes/housing-opportunity/housing-opportunity-guide-parking.pdf",
+        "note": "The city compares two spaces with a studio and estimates average underground construction at $67,500 per space. The $135,000 figure doubles that estimate."
+      },
+      {
+        "title": "New York City Zoning Resolution ` 25-211",
+        "url": "https://zoningresolution.planning.nyc.gov/article-ii/chapter-5/25-211",
+        "note": "The new rule depends on location and creation date. Existing units have separate provisions.",
+        "update": {
+          "title": "City Planning’s three-zone explanation",
+          "url": "https://www.nyc.gov/assets/planning/downloads/pdf/our-work/plans/citywide/city-of-yes-housing-opportunity/applicability-maps/mncd02.pdf#page=35"
+        }
+      }
+    ]
   },
   {
-    "slug": "school-spending",
     "section": "classroom",
-    "headline": "Public Schools Spend $16,000 Per Kid to Teach Compliance, Outsource Basic Reading to YouTube",
-    "chain": "04",
-    "cause": "Education spending",
-    "defect": "Reading instruction",
     "image": "school.webp",
     "alt": "An American school bus in a newsprint collage.",
-    "preview": true,
-    "paragraphs": [],
-    "sources": []
+    "chain": "04",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "school-spending",
+    "headline": "Schools Spend $17,619 per Pupil. Can Somebody Read the Report Card?",
+    "highlight": "$17,619",
+    "deck": "The money is easy to count. For the reading results, you’ll want a quiet room and the good bourbon.",
+    "cause": "2024 · School operating costs rise 6.6% per pupil",
+    "defect": "40% of fourth graders score below NAEP Basic in reading",
+    "paragraphs": [
+      "Dear Parent,",
+      "Your school system is bringing home two papers today. Please sign both and return them in the folder your child has been using to transport half a banana since September.",
+      "## The first paper is from accounting",
+      "In fiscal 2024, U.S. public schools averaged **$17,619 per pupil** in current spending. That’s up 6.6% from $16,526 the year before, in dollars unadjusted for inflation.",
+      "That figure covers the operation of a school. Nobody handed your kid’s teacher seventeen grand and told her to go absolutely apeshit at Scholastic.",
+      "## The second paper was at the bottom of the backpack",
+      "On the 2024 national reading assessment, **40% of fourth graders** scored below NAEP Basic. Only 31% reached NAEP Proficient or higher.",
+      "Proficient is a demanding national benchmark. Calling the other 69% illiterate would be a spectacular way to fail the reading portion of this article.",
+      "The two reports measure different things. Put them on the same kitchen table and a parent still has a pretty reasonable question.",
+      "Which reading program did we buy, how do we know it works, and can somebody please answer before this banana turns to liquor?",
+      "Please initial here to confirm you understood the question."
+    ],
+    "sources": [
+      {
+        "title": "Census Bureau school finance survey",
+        "url": "https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html",
+        "note": "The fiscal 2024 release compares national current spending per pupil with fiscal 2023 in nominal dollars."
+      },
+      {
+        "title": "The Nation’s Report Card, fourth-grade reading",
+        "url": "https://www.nationsreportcard.gov/reports/reading/2024/g4_8/national-trends/?grade=4",
+        "note": "National 2024 achievement levels. NAEP Proficient and a state’s grade-level standard are distinct measures."
+      }
+    ]
+  },
+  {
+    "section": "classroom",
+    "image": "teacher.webp",
+    "alt": "A teacher in dark glasses balances a pile of classroom supplies.",
+    "chain": "07",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "teacher-supplies",
+    "seriesPart": 2,
+    "headline": "School Hires Teacher, Discovers She Comes With a Credit Card",
+    "deck": "The most dependable source of classroom funding may be standing in the checkout line at Target, quietly losing her mind.",
+    "cause": "Teachers need supplies for their classrooms",
+    "defect": "94% reported unreimbursed purchases in 2014–15",
+    "paragraphs": [
+      "Every August, a woman pushes a cart containing 36 glue sticks, four boxes of tissues and enough disinfecting wipes to clean up after a bachelor party in a rented pontoon boat.",
+      "The cashier asks if she’s getting ready for back-to-school.",
+      "She’s getting ready for work.",
+      "## Meet the district’s smallest bank",
+      "In a federal survey covering the 2014–15 school year, **94% of public school teachers** said they spent their own money on classroom supplies without reimbursement. Among those who did, the average was **$478**.",
+      "Picture the guy who runs the forklift at a distribution center. On his way home, the boss asks him to pick up a pallet of shrink wrap. Just put it on your Discover card, bud. The warehouse has a wish list.",
+      "That guy would find a new job before the forklift stopped beeping.",
+      "## Who picked up the tab?",
+      "In 2020–21, women made up 77% of public school teachers and **89% of elementary teachers**. Go looking for the person quietly subsidizing your first grader’s education and the odds are pretty good she’s in aisle six.",
+      "The cashier asks if she’d like to round up for local schools.",
+      "Ma’am. Read the cart."
+    ],
+    "sources": [
+      {
+        "title": "NCES corrected classroom spending table",
+        "url": "https://nces.ed.gov/pubs2018/2018097rev_errata.pdf",
+        "note": "For school year 2014–15, the corrected national row gives 94% and a mean of $478 among teachers who spent their own money."
+      },
+      {
+        "title": "NCES teacher demographics",
+        "url": "https://nces.ed.gov/programs/coe/pdf/2023/clr_508.pdf",
+        "note": "The separate 2020–21 survey reports the share of women among all public school teachers and at the elementary level."
+      }
+    ]
+  },
+  {
+    "section": "classroom",
+    "image": "recess.webp",
+    "alt": "An oversized whistle beside an empty playground swing.",
+    "chain": "08",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "recess-law",
+    "seriesPart": 3,
+    "headline": "Florida Writes a Law Telling Children Exactly How Long to Be Spontaneous",
+    "deck": "The state has set aside 20 consecutive minutes for unstructured fun. Please have your imagination warmed up before the bell.",
+    "cause": "The school day runs on a tight schedule",
+    "defect": "Free play gets a legally protected time slot",
+    "paragraphs": [
+      "Give a seven-year-old a stick and an empty field. By lunch he’s got a horse, a sword and a pending boundary dispute with a neighboring kingdom.",
+      "Give the same field to a group of adults and by lunch you’ll have a subcommittee, a liability waiver and a preliminary estimate of how much it’ll cost to remove the stick.",
+      "## The great outdoor compromise",
+      "Florida’s 2025 education code gives district school boards a very specific assignment. For kindergarten through fifth grade, provide at least **100 minutes** of supervised, unstructured recess a week, with at least **20 consecutive minutes** each day. Charter schools are exempt from that requirement.",
+      "Consecutive is doing heroic work in that sentence. Without it you can practically hear somebody in a meeting asking if the walk to the bathroom counts.",
+      "The CDC lists better attention and fewer classroom disruptions among the benefits of recess.",
+      "Somewhere, a teacher has known this since the afternoon she watched a little boy unscrew his desk with a dime.",
+      "## A modest workplace proposal",
+      "Try the same deal at the office. At 2 p.m. everybody goes outside. No phones, no trust falls, no professional development. Just twenty minutes to kick a ball as hard as you can.",
+      "The first person to call it a wellness initiative has to go get the ball."
+    ],
+    "sources": [
+      {
+        "title": "Florida Statutes ` 1003.455(6), 2025",
+        "url": "https://www.flsenate.gov/laws/statutes/2025/1003.455",
+        "note": "The subsection spells out the weekly minimum, daily consecutive minutes, grades and charter school exception."
+      },
+      {
+        "title": "CDC on recess and classroom behavior",
+        "url": "https://www.cdc.gov/physical-activity-education/recess/",
+        "note": "The agency summarizes research on attention, concentration and classroom disruptions."
+      }
+    ]
+  },
+  {
+    "section": "fine-print",
+    "image": "speech.webp",
+    "alt": "A clipped roll of parchment in front of a college building.",
+    "chain": "09",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "constitution-day",
+    "seriesPart": 4,
+    "headline": "College Stops Students Handing Out the Constitution on Constitution Day",
+    "deck": "The free speech area was booked. Apparently the First Amendment should have called ahead.",
+    "cause": "2013 · A California college requires advance registration",
+    "defect": "A Constitution Day handout turns into a $50,000 settlement",
+    "paragraphs": [
+      "September 17 is Constitution Day. Schools that receive federal funds have to put on an educational program about the Constitution. In 2013, Modesto Junior College managed to teach a hell of a lesson right outside the student center.",
+      "Three students started handing out copies of the Constitution. About ten minutes later, a campus police officer told them they needed permission.",
+      "## Have you tried making an appointment?",
+      "According to the Foundation for Individual Rights in Education, which helped with the case, student Robert Van Tuinen went to the campus office and learned two things.",
+      "One, events had to be registered **five days ahead**. Two, the little patch of campus set aside for free speech was already in use.",
+      "Some poor bastard had taken the trouble to print out the very document that explained what was wrong with this arrangement, and nobody would let him pass it around.",
+      "## Tuition for the administration",
+      "Van Tuinen sued. The college changed its rules to allow expression in open areas of campus. The settlement included **$50,000** for compensation and legal expenses.",
+      "The students went to college to learn how the government works.",
+      "By the end of the semester they’d met the police, visited the permit office and hired a lawyer.",
+      "Give those kids the credits."
+    ],
+    "sources": [
+      {
+        "title": "U.S. Department of Education, Constitution Day",
+        "url": "https://fsapartners.ed.gov/sites/default/files/2026-09/ConstitutionDayDCL26.pdf",
+        "note": "The department explains the September 17 requirement for institutions receiving federal funds."
+      },
+      {
+        "title": "FIRE’s account of the Modesto case",
+        "url": "https://www.thefire.org/sites/default/files/2018/12/17163044/Abbott-v.-Pastides-Supreme-Court-Petition-for-Writ-of-Certiorari.pdf#page=179",
+        "note": "See the Modesto Junior College entry on appendix pages 130a–132a. It describes the incident, filing, policy change and settlement."
+      }
+    ]
   }
 ]
