@@ -55,15 +55,17 @@ const link=(url,title)=>`<a class="more" href="${url}">${title} ${icon('arrow-ri
 const back=`<a class="back" href="/">${icon('arrow-left')} Front page</a>`
 const heading=(title,desc='')=>`${back}<h1>${escape(title)}</h1>${desc?`<p class="deck">${escape(desc)}</p>`:''}`
 const empty=(text,hidden=false)=>`<div id="empty" ${hidden?'hidden':''}><p>${text}</p>${link('/investigations/','Browse investigations')}</div>`
+function inline(text){
+ return escape(text).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\*([^*]+)\*/g,'<em>$1</em>')
+}
 function paragraph(text){
  if(text.startsWith('## '))return `<h2>${escape(text.slice(3))}</h2>`
- const body=escape(text).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\*([^*]+)\*/g,'<em>$1</em>')
- return `<p>${body}</p>`
+ return `<p>${inline(text)}</p>`
 }
 function receipt(src){
  const anchor=record=>`<a href="${escape(record.url)}" rel="noopener noreferrer" target="_blank">${escape(record.title)} ${icon('arrow-up-right')}</a>`
  const links=[src.update,...(src.links||[])].filter(Boolean)
- return `<li>${src.url?anchor(src):escape(src.title)}${src.claim?`<div>${escape(src.claim)}</div>`:''}${src.note?`<div>${src.claim?'<strong class="review-label">Source check</strong>':''}${escape(src.note)}</div>`:''}${links.map(l=>`<div>${anchor(l)}</div>`).join('')}</li>`
+ return `<li>${src.url?anchor(src):escape(src.title)}${src.claim?`<div>${inline(src.claim)}</div>`:''}${src.note?`<div>${src.claim?'<strong class="review-label">Source check</strong>':''}${escape(src.note)}</div>`:''}${links.map(l=>`<div>${anchor(l)}</div>`).join('')}</li>`
 }
 function article(s,stories){
  const next=stories.find(item=>item.slug===s.next)||(s.seriesPart&&stories.find(item=>item.seriesPart===s.seriesPart+1))

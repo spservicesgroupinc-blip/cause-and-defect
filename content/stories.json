@@ -60,47 +60,83 @@
     ]
   },
   {
-    "section": "local",
-    "image": "traffic.webp",
-    "alt": "A vintage car above a highway packed with traffic.",
-    "chain": "05",
+    "section": "classroom",
+    "image": "single-file.webp",
+    "alt": "An office worker grips a steering wheel at a school desk in a line of commuters.",
+    "chain": "11",
     "preview": false,
-    "receiptsTitle": "The Receipts",
-    "slug": "assembly-line",
-    "headline": "Henry Ford Built a Car in 90 Minutes. You’re Paying $767 a Month to Sit Still.",
-    "highlight": "$767",
-    "deck": "A century of automotive innovation has given us heated seats, adaptive cruise control and the ability to watch a pedestrian beat us to Chipotle.",
-    "cause": "1913 · Ford’s moving assembly line",
-    "defect": "$1.66 trillion in U.S. auto loan balances at the end of 2025",
-    "defectLabel": "$1.66 trillion",
+    "commentary": true,
+    "receiptsTitle": "THE RECEIPTS",
+    "slug": "single-file",
+    "headline": "Industrialists Built Public Schools to Teach You to Walk in Single File—So You Could Finance a $48,000 Car and Sit in Traffic",
+    "highlight": "$48,000",
+    "cause": "Industrialist-Backed Factory Schools",
+    "defect": "72-Month Auto Loans, Traffic & Parking-Lot Hell",
     "paragraphs": [
-      "The light turns green. The Honda Odyssey in front of you doesn’t move. By the fourth second, you’ve developed some fairly extreme views on who should be allowed to reproduce.",
-      "Take a breath. You have nowhere to be. The guy in the Odyssey is going to the same damn office park.",
-      "## We got the moving part backward",
-      "In 1913, Ford put the moving assembly line to work at Highland Park. The car came to the workers. Eventually, they could build a Model T in **90 minutes**.",
-      "Today the workers come to the car. Every morning, in the dark, carrying a travel mug and a little Tupperware coffin full of leftover chicken.",
-      "In the last quarter of 2025, Experian put the average monthly payment on a new vehicle loan at **$767**. Keep that up for a year and you’ve spent **$9,204** before gas, insurance or the mysterious orange light shaped like a submarine.",
-      "## The annual performance review",
-      "By year’s end, Americans owed **$1.66 trillion** on auto loans.",
-      "Consider what your car actually did today. It took you to work, sat outside for eight hours and took you home. You did the same commute, worked the entire shift and still had to pay the son of a bitch.",
-      "The light’s green again.",
-      "That was you this time."
+      "If you ever wondered why your soul leaves your body at 5:15 PM on a Tuesday, staring at the bumper of a Nissan Altima while making a $740 monthly payment, don’t blame your attitude. Blame your training.",
+      "We spent a century perfecting a closed loop of pure misery: industrialists shaped public schools to break kids into obedient assembly-line workers, then sold those workers cars, then paved the entire country into a parking lot so they could sit in gridlock until they die.",
+      "## 1. Walk in single file and shut up.",
+      "In the early 1900s, industrial titans like Henry Ford, John D. Rockefeller, and Andrew Carnegie had a problem: factories were booming, and independent thinkers make terrible assembly-line workers. Rockefeller’s General Education Board poured millions into standardizing American schooling, while education architects like Ellwood Cubberley openly called schools \"factories\" for shaping raw kids into standardized labor. The curriculum? Walk in single file. Sit still. Raise your hand to pee. Move when the bell rings. Conform, or get punished.",
+      "## 2. Build the car, then make it mandatory.",
+      "Thirteen years of bell-ringing misery worked like a charm. Compliant graduates poured into factories and built millions of cars. To make sure you *had* to buy one, GM, Firestone, and Standard Oil helped buy up and scrap American streetcars (earning a laughable $5,000 antitrust fine in 1949), and Congress poured highways straight through every walkable town.",
+      "## 3. Turn the country into a giant parking lot.",
+      "Once everyone was forced behind a wheel, city planners passed minimum parking mandates—forcing every strip mall and apartment to surround itself with acres of dead asphalt. America now has roughly **2 billion parking spaces** for 280 million cars. You can’t even walk from Target to the Wendy’s next door without risking your life across six lanes of concrete.",
+      "## 4. Enjoy your cage.",
+      "Now you spend 40 hours a week at a job you were trained to tolerate, just to pay off a depreciating $48,000 steel box at 8% interest, so you can sit motionless in traffic for 50+ hours a year—still waiting in single file, still waiting for the light to tell you when you’re allowed to move.",
+      "The bell rang in 1913. You’re still sitting at your desk."
     ],
     "sources": [
       {
-        "title": "Ford’s history of the moving assembly line",
-        "url": "https://corporate.ford.com/articles/history/moving-assembly-line/",
-        "note": "Ford dates the Highland Park change to 1913 and describes the 90-minute Model T build."
+        "title": "Industrialist Funding & Design:",
+        "url": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/",
+        "claim": "John D. Rockefeller’s General Education Board (founded 1902, donating $180M+ to standardize U.S. education), Henry Ford’s Trade School (1916), and Ellwood Cubberley’s *Public School Administration* (1916), which explicitly framed schools as industrial factories.",
+        "note": "The Rockefeller Archive Center reports $325 million across all levels of education from 1902 to 1965, with an emphasis on higher education. These records don’t establish a joint plan to train future car buyers.",
+        "links": [
+          {
+            "title": "Henry Ford Trade School history",
+            "url": "https://www.thehenryford.org/collections/explore/articles/back-to-school-with-the-henry-ford-trade-school"
+          },
+          {
+            "title": "Cubberley’s Public School Administration",
+            "url": "https://books.google.com/books/about/Public_School_Administration.html?id=Jw8CAAAAYAAJ"
+          }
+        ]
       },
       {
-        "title": "Experian’s Q4 2025 auto finance report",
-        "url": "https://www.experian.com/blogs/insights/adapting-to-change-subprime-borrowers-re-entered-the-market-in-q4-2025/",
-        "note": "The new-vehicle loan payment averaged $767. Twelve payments at that rate total $9,204."
+        "title": "The Streetcar Coup:",
+        "url": "https://law.justia.com/cases/federal/appellate-courts/F2/186/562/162881/",
+        "claim": "*United States v. National City Lines* (1949) antitrust conviction of GM, Firestone, and Standard Oil; Federal-Aid Highway Act of 1956.",
+        "note": "The jury convicted the defendants of conspiring to monopolize sales of buses, fuel and other supplies to transit systems. It acquitted them on the broader count involving control of transit companies.",
+        "links": [
+          {
+            "title": "National Archives · Federal-Aid Highway Act of 1956",
+            "url": "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act"
+          }
+        ]
       },
       {
-        "title": "New York Fed household debt report",
+        "title": "Parking-Lot Sprawl:",
+        "url": "https://www.routledge.com/High-Cost-of-FreeParking/Shoup/p/book/9780367330019",
+        "claim": "Donald Shoup’s *The High Cost of Free Parking* and urban land estimates (~1.5–2 billion U.S. parking spaces).",
+        "note": "The Berkeley study’s highest scenario assumes eight spaces per vehicle. The researchers describe that assumption as unverified. Their lowest scenario yielded 722 million spaces.",
+        "links": [
+          {
+            "title": "UC Berkeley · Four parking estimates",
+            "url": "https://escholarship.org/content/qt16r4t7p7/qt16r4t7p7.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "title": "The Daily Misery:",
         "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/pdf/hhdc_2025q4.pdf#page=2",
-        "note": "Page 2 gives the national auto loan balance at the end of 2025."
+        "claim": "NY Fed Household Debt Report ($1.6T+ in U.S. auto loans); INRIX Global Traffic Scorecard (40–50+ hours/year lost in traffic).",
+        "note": "The New York Fed reported $1.66 trillion in auto loan balances at the end of 2025. INRIX estimated 49 hours lost per U.S. driver in 2025. The car price, rate and payment in the story are illustrative.",
+        "links": [
+          {
+            "title": "INRIX · 2025 Global Traffic Scorecard",
+            "url": "https://inrix.com/blog/congestion-up-fatalities-down-what-the-2025-inrix-global-traffic-scorecard-reveals/"
+          }
+        ]
       }
     ]
   },
@@ -217,6 +253,51 @@
             "url": "https://stacks.cdc.gov/view/cdc/6031"
           }
         ]
+      }
+    ]
+  },
+  {
+    "section": "local",
+    "image": "traffic.webp",
+    "alt": "A vintage car above a highway packed with traffic.",
+    "chain": "05",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "assembly-line",
+    "headline": "Henry Ford Built a Car in 90 Minutes. You’re Paying $767 a Month to Sit Still.",
+    "highlight": "$767",
+    "deck": "A century of automotive innovation has given us heated seats, adaptive cruise control and the ability to watch a pedestrian beat us to Chipotle.",
+    "cause": "1913 · Ford’s moving assembly line",
+    "defect": "$1.66 trillion in U.S. auto loan balances at the end of 2025",
+    "defectLabel": "$1.66 trillion",
+    "paragraphs": [
+      "The light turns green. The Honda Odyssey in front of you doesn’t move. By the fourth second, you’ve developed some fairly extreme views on who should be allowed to reproduce.",
+      "Take a breath. You have nowhere to be. The guy in the Odyssey is going to the same damn office park.",
+      "## We got the moving part backward",
+      "In 1913, Ford put the moving assembly line to work at Highland Park. The car came to the workers. Eventually, they could build a Model T in **90 minutes**.",
+      "Today the workers come to the car. Every morning, in the dark, carrying a travel mug and a little Tupperware coffin full of leftover chicken.",
+      "In the last quarter of 2025, Experian put the average monthly payment on a new vehicle loan at **$767**. Keep that up for a year and you’ve spent **$9,204** before gas, insurance or the mysterious orange light shaped like a submarine.",
+      "## The annual performance review",
+      "By year’s end, Americans owed **$1.66 trillion** on auto loans.",
+      "Consider what your car actually did today. It took you to work, sat outside for eight hours and took you home. You did the same commute, worked the entire shift and still had to pay the son of a bitch.",
+      "The light’s green again.",
+      "That was you this time."
+    ],
+    "sources": [
+      {
+        "title": "Ford’s history of the moving assembly line",
+        "url": "https://corporate.ford.com/articles/history/moving-assembly-line/",
+        "note": "Ford dates the Highland Park change to 1913 and describes the 90-minute Model T build."
+      },
+      {
+        "title": "Experian’s Q4 2025 auto finance report",
+        "url": "https://www.experian.com/blogs/insights/adapting-to-change-subprime-borrowers-re-entered-the-market-in-q4-2025/",
+        "note": "The new-vehicle loan payment averaged $767. Twelve payments at that rate total $9,204."
+      },
+      {
+        "title": "New York Fed household debt report",
+        "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/pdf/hhdc_2025q4.pdf#page=2",
+        "note": "Page 2 gives the national auto loan balance at the end of 2025."
       }
     ]
   },
