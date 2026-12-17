@@ -33,13 +33,13 @@ const headline=s=>s.highlight?escape(s.headline).replace(escape(s.highlight),`<m
 const label=s=>escape(sections[s.section][0])
 const metadata=s=>s.draft?'Draft':s.preview?'Preview':`${s.verified?'Verified &nbsp;•&nbsp; ':''}${s.sources.length} primary source${s.sources.length===1?'':'s'}`
 const trail=(s,full=false)=>`<div class="trail ${full?'full':''}">
-  <div>Cause${full?'':s.cause.match(/^\d{4}/)?' '+s.cause.slice(0,4):''}${full?`<strong>${escape(s.cause)}</strong>`:''}</div>
+  <div>Cause${full?'':s.causeLabel?' '+escape(s.causeLabel):s.cause.match(/^\d{4}/)?' '+s.cause.slice(0,4):''}${full?`<strong>${escape(s.cause)}</strong>`:''}</div>
   <i></i><div>Defect${full?'':s.defectLabel?' '+escape(s.defectLabel):s.defect.match(/^\d{4}/)?' '+s.defect.slice(0,4):''}${full?`<strong>${escape(s.defect)}</strong>`:''}</div></div>`
 const hero=s=>`<article class="hero">
-  <div class="lead ${s.headline.length>55?'long':''}">
-    <div class="meta"><b>Lead investigation</b><span>Chain #${escape(s.chain)} &nbsp;•&nbsp; ${metadata(s)}</span></div>
+  <div class="lead ${s.headline.length>85?'long extended':s.headline.length>55?'long':''}">
+    <div class="meta"><b>Lead investigation</b><span>${label(s)} &nbsp;•&nbsp; ${metadata(s)}</span></div>
     <h1><a href="${href(s)}">${headline(s)}</a></h1>
-    ${s.deck?`<p>${escape(s.deck)}</p>`:''}
+    ${s.deck||s.paragraphs[0]?`<p>${escape(s.deck||s.paragraphs[0])}</p>`:''}
     <div class="row"><a class="btn" href="${href(s)}">Read investigation ${icon('arrow-right')}</a>${save(s)}</div>
   </div>
   <a class="feature" href="${href(s)}" tabindex="-1">${image(s,true)}${trail(s)}</a>
@@ -62,7 +62,8 @@ function paragraph(text){
 }
 function receipt(src){
  const anchor=record=>`<a href="${escape(record.url)}" rel="noopener noreferrer" target="_blank">${escape(record.title)} ${icon('arrow-up-right')}</a>`
- return `<li>${src.url?anchor(src):escape(src.title)}${src.note?`<div>${escape(src.note)}</div>`:''}${src.update?anchor(src.update):''}</li>`
+ const links=[src.update,...(src.links||[])].filter(Boolean)
+ return `<li>${src.url?anchor(src):escape(src.title)}${src.claim?`<div>${escape(src.claim)}</div>`:''}${src.note?`<div>${src.claim?'<strong class="review-label">Source check</strong>':''}${escape(src.note)}</div>`:''}${links.map(l=>`<div>${anchor(l)}</div>`).join('')}</li>`
 }
 function article(s,stories){
  const next=stories.find(item=>item.slug===s.next)||(s.seriesPart&&stories.find(item=>item.seriesPart===s.seriesPart+1))
@@ -74,7 +75,7 @@ function article(s,stories){
   <h1${s.headline.length>95?' class="extended"':''}>${headline(s)}</h1>
   ${s.deck?`<p class="deck">${escape(s.deck)}</p>`:''}
   <div class="byline"><span>${s.draft?'Source review pending':s.preview?'Layout preview · Unverified example':escape([s.author,s.date].filter(Boolean).join(' · '))}</span>
-  ${readingTime?`<div class="reading">${readingTime} <a href="#sources">${s.sources.length} sources ↓</a></div>`:''}
+  ${readingTime?`<div class="reading">${readingTime} <a href="#sources">${s.sources.length} receipts ↓</a></div>`:''}
   ${save(s)}<button id="share">${icon('share-2')} Share</button></div>
   <div role="status" id="status"></div>
   ${image(s,true)}
@@ -105,7 +106,7 @@ export function pages(stories,settings){
  const pages=[]
  function add(path,title,content,active='',story=null){
    const name=title?title+' | Cause & Defect':'Cause & Defect'
-   const meta=story?.draft?'Draft · '+story.deck:story?.preview?'Unverified layout preview. '+tagline:story?.deck||tagline
+   const meta=story?.draft?'Draft · '+(story.deck||story.paragraphs[0]||story.headline):story?.preview?'Unverified layout preview. '+tagline:story?.deck||tagline
    const base=settings.siteUrl.replace(/\/$/,'')
    pages.push({path,html:`<!DOCTYPE html>
 <html lang="en"><head>

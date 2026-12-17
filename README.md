@@ -2,7 +2,7 @@
 
 Cause & Defect is a mobile-first investigative publication. The static build includes section pages, article source notes, search, local bookmarks, offline reading, and generated social cards.
 
-**Editorial status** — The auto-debt and sugar industry articles are public drafts. The sugar draft includes four annotated receipts and an update on school milk rules. The archive includes three sample headlines. The tip and subscription forms are in preview mode.
+**Editorial status** — The Fort Wayne, auto-debt and sugar industry articles are public drafts. The Fort Wayne article leads the homepage and has four annotated receipt groups. The sugar draft includes four annotated receipts and an update on school milk rules. The archive includes three sample headlines. The tip and subscription forms are in preview mode.
 
 ## Deploy on Vercel
 

@@ -1,5 +1,81 @@
 [
   {
+    "slug": "fort-wayne-remote-workers",
+    "section": "local",
+    "headline": "Fort Wayne Spends $125 Million to Lure Remote Workers Into 186 Days of Clouds and Miserable Faces",
+    "highlight": "$125 Million",
+    "chain": "06",
+    "cause": "$125M+ Civic PR Blitz",
+    "defect": "$100k Transplants Surrounded by People Who Forgot How to Smile",
+    "causeLabel": "$125M+",
+    "defectLabel": "186 cloudy days",
+    "image": "fort-wayne.webp",
+    "alt": "A frowning newcomer wearing a smiley-face pin stands under an umbrella beside the Fort Wayne skyline.",
+    "preview": true,
+    "draft": true,
+    "paragraphs": [
+      "Fort Wayne economic officials are popping champagne over eight straight years of positive migration—mostly because the out-of-state remote workers who fell for the brochure haven't figured out how to break their lease yet.",
+      "Borrowing from the classic 1960s sugar-and-tobacco PR playbook, Northeast Indiana has quietly dropped more than **$125 million** in public-private funds to convince high-earning taxpayers that Allen County is a warm, vibrant oasis.",
+      "## 1. The $125 million bait.",
+      "The slush fund is impressive: $95 million from state READI grants, $30 million for a regional development commission that literally bankrolls social-media \"ambassadors,\" $3.18 million a year in county room taxes, and a $1.5 million MakeMyMove match. The goal? Bribe $100k-a-year remote workers to move here with affordability, a free museum pass, and invites to a networking mixer called *Meet Me @ 5:05*.",
+      "## 2. Miserable faces and zero waves.",
+      "What the glossy brochure leaves out is that once you unpack, you join a metro where **89.4% of commuters drive**—in a state tied for **#7 worst in America for confrontational driving**. Worse, everyone looks utterly miserable. People here genuinely do not know how to smile and wave. Lift two fingers off your steering wheel or crack a smile at a four-way stop, and locals stare straight ahead with the dead-eyed scowl of someone who just got audited by the IRS.",
+      "## 3. Six months of gray and a locked front door.",
+      "It isn’t personal; it’s just meteorology and math. NOAA ranks Fort Wayne the **9th gloomiest city in America**, serving up 186 cloudy days a year and a blistering 3.0 hours of daily sunlight in December. Meanwhile, 88% of urban residents lived in the exact same house last year. Every adult friend group was legally sealed in 4th grade, leaving locals with zero biological urge to move a facial muscle for a stranger from Oregon.",
+      "## 4. The official verdict: \"Fine, I guess.\"",
+      "Even Allen County’s own 2025 survey couldn’t fake a smile. Only **21%** rated community openness highly, **55%** admitted they have few or no close friends nearby, and WalletHub’s 2026 Happiest Cities index parked Fort Wayne at a thrilling **132nd out of 182**.",
+      "Still, civic boosters aren't backing down. For a few thousand bucks in relocation perks and a free museum pass, you too can experience the timeless Midwest magic of squinting through gray December sleet on Coldwater Road, surrounded by miserable faces who wouldn't wave if your bumper was on fire."
+    ],
+    "receiptsTitle": "The Receipts",
+    "sources": [
+      {
+        "title": "The $125M+ Stack",
+        "url": "https://neindiana.com/blog/northeast-indiana-rda-update/",
+        "claim": "$50M READI 1.0, $45M READI 2.0, $30M NEISDC regional plan, $1.5M MakeMyMove match, $3.18M/yr Visit Fort Wayne room tax, and a $300k city marketing contract (2024).",
+        "note": "The $95M in READI awards and the $30M commission plan cover regional development, including housing and workforce projects. The records do not establish $125M in city spending on remote-worker recruitment. The match, tax and contract amounts still need documentation.",
+        "update": {
+          "title": "Indiana budget agenda, page 4",
+          "url": "https://www.in.gov/sba/files/April-2024-State-Budget-Committee-Agenda.pdf#page=4"
+        },
+        "links": [
+          {
+            "title": "Relocation benefits",
+            "url": "https://www.makemymove.com/get-paid/northeast-indiana"
+          },
+          {
+            "title": "Allen County migration through 2024",
+            "url": "https://www.greaterfortwayneinc.com/news/domestic-migration-2025/"
+          }
+        ]
+      },
+      {
+        "title": "The Commute",
+        "claim": "89.4% vehicle commute share; Indiana tied #7 worst for confrontational driving.",
+        "note": "The commute percentage and the tie need confirmation. This 2024 summary lists Indiana eighth.",
+        "update": {
+          "title": "2024 driving survey summary",
+          "url": "https://www.carriermanagement.com/news/2024/07/26/264762.htm"
+        }
+      },
+      {
+        "title": "The Weather & Cliques",
+        "url": "https://www.move.org/gloomiest-cities-in-the-us/",
+        "claim": "NOAA data (9th gloomiest U.S. city, 186 cloudy days/yr); 2024 U.S. Census (88% residential stability).",
+        "note": "Move.org lists 186 cloudy days and places Fort Wayne 47th in its table using NOAA data. The ninth-place attribution, December sunshine figure and residential stability rate need confirmation."
+      },
+      {
+        "title": "The Reality Check",
+        "url": "https://assets.ylni.org/media/YLNI-CFGFW_Soul-of-the-Community-Report_2025_web_single.pdf?v=1760370097",
+        "claim": "2025 Allen County Soul of the Community survey (21% openness, 55% few/no close friends); WalletHub 2026 Happiest Cities (#132 of 182).",
+        "note": "The survey covered 413 Allen County residents ages 20–40. Of those surveyed, 21% rated openness highly, and 39% reported a few close friends in their community while 16% reported none.",
+        "update": {
+          "title": "WalletHub’s 2026 city rankings",
+          "url": "https://wallethub.com/edu/happiest-places-to-live/32619"
+        }
+      }
+    ]
+  },
+  {
     "slug": "assembly-line",
     "section": "local",
     "headline": "Henry Ford Got His Assembly Line. You Got a $740 Monthly Payment.",
