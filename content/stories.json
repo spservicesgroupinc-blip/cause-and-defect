@@ -60,6 +60,61 @@
     ]
   },
   {
+    "section": "family",
+    "image": "court.webp",
+    "alt": "A judge’s gavel over stacks of money beside a red printed brushstroke.",
+    "chain": "12",
+    "receiptsTitle": "THE RECEIPTS",
+    "slug": "title-iv-d-federal-match",
+    "headline": "Federal Government Pays States to Cut Welfare Spending; Accidentally Builds a Multi-Billion-Dollar Machine That Evicts Dads",
+    "cause": "1975 Title IV-D Federal Matching Funds",
+    "defect": "Minimum Overnights, Weaponized Divorce & a Booming Lawyer Economy",
+    "causeLabel": "1975 Title IV-D",
+    "defectLabel": "Minimum overnights",
+    "paragraphs": [
+      "If you ever wondered why family court feels less like a hall of justice and more like a rigged casino where the house always wins and Dad leaves in a barrel, stop blaming \"bad judges\" and look at the federal invoice.",
+      "In 1975, Congress wanted to cut welfare spending. Their solution was so brilliantly shortsighted it accidentally turned fatherhood into a state revenue stream.",
+      "## 1. Put a bounty on child support.",
+      "To recoup welfare costs, Congress passed **Title IV-D of the Social Security Act**. The deal was simple: the federal government reimburses states for **66%** of their child support enforcement costs, *plus* hands out performance-based incentive bonuses tied to how much money they collect.",
+      "## 2. Shrink Dad’s overnights.",
+      "Once states realized child support was a federally subsidized cash cow, the math got ugly fast. In most states, child support orders are tied directly to overnight parenting time. Give a father 50/50 custody, and the payment drops. Stick him with \"every other weekend,\" and the monthly order—and the state’s collection numbers—skyrocket.",
+      "## 3. Hand out a loaded weapon.",
+      "By defaulting to minimum overnights for fathers, the state handed every mother considering divorce a massive financial and legal weapon. Why share custody peacefully when the system rewards you with primary control, a tax-free monthly check, and total leverage over your ex?",
+      "## 4. Feed the conflict engine.",
+      "Nothing makes a divorce attorney smile like a fight over overnights. Turning parenting time into a financial tug-of-war built a multi-billion-dollar family law industry fueled by billable hours, endless motions, and manufactured conflict.",
+      "The lawyers buy lake houses. The states cash their federal matching checks. Millions of kids lose their fathers. *Oops.*",
+      "Congress tried to save a buck on welfare and accidentally turned the American family into a billing code."
+    ],
+    "sources": [
+      {
+        "title": "The 1975 Bounty",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HE24-PURL-gpo65614/pdf/GOVPUB-HE24-PURL-gpo65614.pdf#page=29",
+        "note": "Title IV-D of the Social Security Act (Public Law 93-647), establishing the federal-state child support enforcement program to offset AFDC/TANF costs."
+      },
+      {
+        "title": "The 66% Match & Bonuses",
+        "url": "https://www.law.cornell.edu/uscode/text/42/655",
+        "links": [
+          {
+            "title": "45 CFR § 301.1 applicable matching rate",
+            "url": "https://www.law.cornell.edu/cfr/text/45/301.1"
+          }
+        ],
+        "note": "42 U.S.C. § 655 and 45 CFR Part 305 authorize 66% federal reimbursement of state administrative costs plus performance-based federal incentive payments."
+      },
+      {
+        "title": "The Collection Machine",
+        "url": "https://www.acf.hhs.gov/sites/default/files/documents/ocse/2023_infographic_national.pdf#page=1",
+        "note": "HHS Office of Child Support Services annual reports document more than $30 billion collected annually nationwide, with funds retained directly by states and the federal government to offset public assistance."
+      },
+      {
+        "title": "The Overnight Formula",
+        "url": "https://rules.incourts.gov/Content/child-support/guideline6/current.htm",
+        "note": "State child support guidelines using Income Shares models adjust monthly transfer orders based on the non-custodial parent’s court-ordered overnight count."
+      }
+    ]
+  },
+  {
     "section": "classroom",
     "image": "single-file.webp",
     "alt": "An office worker grips a steering wheel at a school desk in a line of commuters.",
