@@ -35,15 +35,28 @@ const metadata=s=>s.draft?'Draft':s.preview?'Preview':s.commentary?'Commentary':
 const trail=(s,full=false)=>`<div class="trail ${full?'full':''}">
   <div>Cause${full?'':s.causeLabel?' '+escape(s.causeLabel):s.cause.match(/^\d{4}/)?' '+s.cause.slice(0,4):''}${full?`<strong>${escape(s.cause)}</strong>`:''}</div>
   <i></i><div>Defect${full?'':s.defectLabel?' '+escape(s.defectLabel):s.defect.match(/^\d{4}/)?' '+s.defect.slice(0,4):''}${full?`<strong>${escape(s.defect)}</strong>`:''}</div></div>`
-const hero=s=>`<article class="hero">
+const hero=(s,index=0)=>`<article class="hero"${index?' inert aria-hidden="true"':''}>
   <div class="lead ${s.headline.length>85?'long extended':s.headline.length>55?'long':''}">
-    <div class="meta"><b>Lead investigation</b><span>${label(s)} &nbsp;•&nbsp; ${metadata(s)}</span></div>
+    <div class="meta"><b>${index?'Featured':'Lead investigation'}</b><span>${label(s)} &nbsp;•&nbsp; ${metadata(s)}</span></div>
     <h1><a href="${href(s)}">${headline(s)}</a></h1>
-    ${s.deck||s.paragraphs[0]?`<p>${escape(s.deck||s.paragraphs[0])}</p>`:''}
+    ${s.leadTeaser||s.deck||s.paragraphs[0]?`<p>${escape(s.leadTeaser||s.deck||s.paragraphs[0])}</p>`:''}
     <div class="row"><a class="btn" href="${href(s)}">Read investigation ${icon('arrow-right')}</a>${save(s)}</div>
   </div>
-  <a class="feature" href="${href(s)}" tabindex="-1">${image(s,true)}${trail(s)}</a>
+  <a class="feature" href="${href(s)}" tabindex="-1">${image(s,index===0)}${trail(s)}</a>
 </article>`
+function highlights(stories){
+ if(stories.length===1)return hero(stories[0])
+ const selectors=stories.map((s,i)=>`<button class="pick" aria-label="Story ${i+1} of ${stories.length} – ${escape(s.headline)}"${i?'':' aria-current="true"'}><span></span></button>`)
+ return `<section class="highlights" aria-label="Featured stories" aria-roledescription="carousel">
+   <div class="slides">${stories.map(hero).join('')}</div>
+   <div class="slide-controls" hidden>
+     <button class="rotation" aria-label="Pause rotation">${icon('pause')}${icon('play')}</button>
+     <button class="previous" aria-label="Previous story">${icon('chevron-left')}</button>
+     ${selectors.join('')}
+     <button class="next" aria-label="Next story">${icon('chevron-right')}</button>
+   </div>
+ </section>`
+}
 const card=s=>`<article class="card" data-story="${s.slug}" data-section="${s.section}">
   <a class="photo" tabindex="-1" href="${href(s)}">${image(s)}</a>
   <div class="cardline"><a href="/section/${s.section}/">${label(s)}</a>${save(s,true)}</div>
@@ -64,9 +77,9 @@ const feedStory=s=>`<article class="feed-story" data-story="${s.slug}">
 </article>`
 function frontPage(list){
  if(!list.length)return heading('Cause & Defect',tagline)
- const [lead,...stories]=list
+ const stories=list.slice(1)
  const top=stories.slice(0,3),rest=stories.slice(3)
- return hero(lead)+(top.length?`<section class="latest"><div class="sectionbar"><h2>Latest Investigations</h2>${link('/investigations/','View all')}</div>${grid(top)}</section>`:'')
+ return highlights(list.slice(0,5))+(top.length?`<section class="latest"><div class="sectionbar"><h2>Latest Investigations</h2>${link('/investigations/','View all')}</div>${grid(top)}</section>`:'')
   +(rest.length?`<section class="feed" aria-label="More investigations">${rest.map(feedStory).join('')}</section>`:'')
 }
 const link=(url,title)=>`<a class="more" href="${url}">${title} ${icon('arrow-right')}</a>`
