@@ -160,6 +160,68 @@
   },
   {
     "section": "family",
+    "image": "habitat.webp",
+    "alt": "An exhausted mother in three hats looks over at an owl and its owlet in their nest.",
+    "chain": "10",
+    "preview": false,
+    "commentary": true,
+    "receiptsTitle": "THE RECEIPTS",
+    "slug": "human-habitat",
+    "headline": "Nation Spends Billions Protecting Animal Habitats, Spends 75 Years Blowing Up Its Own",
+    "highlight": "75 Years",
+    "cause": "75 Years of Flipping Household Roles",
+    "defect": "Exhausted Moms Playing Good Cop and Bad Cop Alone",
+    "paragraphs": [
+      "If a biologist removes the males from a wolf pack or disrupts a bird’s nesting roles, the entire scientific community loses its mind. We immediately pass federal laws and throw billions of dollars at the problem because everyone agrees on one basic rule: **mess with nature, and shit gets fucked up.**",
+      "Unless, of course, the species is human. Then we just wing it and act surprised when the house catches fire.",
+      "## 1. Protect the wildlife.",
+      "Every year, the U.S. spends billions of taxpayer dollars on conservation, wildlife agencies, and habitat restoration. Why? Because we fully understand that animals have biological roles evolved over thousands of years, and if you scramble their environment, the whole ecosystem collapses.",
+      "## 2. Blow up the living room.",
+      "Meanwhile, we spent the last 75 years running a massive, unapproved lab experiment on our own habitat. We told women they don’t need a man, flipped traditional household roles upside down, and treated the two-parent division of labor like an outdated software bug—shrugging *\"eh, this will probably work out fine.\"*",
+      "## 3. The impossible hat-trick.",
+      "Spoiler: it didn't. Mothers were never designed to wear every hat in the building. Forcing one person to be the full-time breadwinner, the nurturing, coddling mom, *and* the stern, boundary-setting disciplinarian isn't empowerment—it’s a structural disaster. You can't be the soft landing and the drill sergeant at the exact same time without burning out or breaking the kid.",
+      "## 4. Blame everything except the blueprint.",
+      "Now maternal burnout is at an all-time high, kids are medicated and anxious, and nobody can figure out why an entire generation lacks basic discipline.",
+      "We spend billions making sure a spotted owl has the exact right tree branch to raise its young, while telling human mothers to do the job of two people in a broken habitat and smile about it. Nature isn't impressed."
+    ],
+    "sources": [
+      {
+        "title": "Protecting Nature:",
+        "claim": "Federal and state wildlife conservation budgets (U.S. Fish & Wildlife Service, Interior Dept., and state agencies) total billions annually to prevent ecological and behavioral disruption.",
+        "url": "https://www.fws.gov/press-release/2025-01/over-13-billion-support-fish-and-wildlife-conservation-and-outdoor-access",
+        "links": [
+          {
+            "title": "Fish & Wildlife Service conservation funding, 2026",
+            "url": "https://www.fws.gov/press-release/2026-02/service-provides-over-12-billion-support-fish-and-wildlife-conservation-and"
+          }
+        ]
+      },
+      {
+        "title": "The Habitat Shift:",
+        "claim": "U.S. Census Bureau historical data showing children living in father-absent / single-mother households surging from ~8% in 1960 to nearly a quarter of all U.S. children today.",
+        "url": "https://www.census.gov/library/stories/2017/08/majority-of-children-live-with-two-parents.html",
+        "links": [
+          {
+            "title": "Census living arrangements through 2025",
+            "url": "https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/ch-1.pdf"
+          }
+        ]
+      },
+      {
+        "title": "The Fallout:",
+        "claim": "Pew Research Center data on soaring parental burnout among solo mothers, alongside decades of CDC and sociological data linking father-absent homes to higher rates of behavioral and emotional issues.",
+        "url": "https://www.pewresearch.org/social-trends/2023/01/24/parenting-in-america-today/",
+        "links": [
+          {
+            "title": "CDC family structure and child health survey, 2001–2007",
+            "url": "https://stacks.cdc.gov/view/cdc/6031"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "family",
     "image": "court.webp",
     "alt": "A judge’s gavel over stacks of money.",
     "chain": "02",

@@ -2,7 +2,7 @@
 
 Cause & Defect is a mobile-first investigative publication. The static build includes section pages, article source notes, search, local bookmarks, offline reading, and generated social cards.
 
-The site contains nine short articles with linked receipts, including the four-part Domino Chain. The tip and subscription forms are still in preview mode.
+The site contains ten articles with linked receipts, including the four-part Domino Chain. Set `commentary` to true to identify an opinion piece on its card, article page and social image. The tip and subscription forms are still in preview mode.
 
 ## Deploy on Vercel
 

@@ -89,7 +89,8 @@ for(const story of [null,...stories.filter(s=>rendered.some(p=>p.path==='/articl
  c.fillStyle=ink
  lines.forEach((l,i)=>c.fillText(l,64,325+(i-(lines.length-1)/2)*size+size*.32,1060))
  c.font='24px Jet';c.fillStyle=red
- c.fillText(story?.draft?'DRAFT  /  SOURCE REVIEW PENDING':story?.preview?'LAYOUT PREVIEW  /  UNVERIFIED EXAMPLE':'NOT SATIRE. RECEIPTS AT '+new URL(settings.siteUrl).hostname.toUpperCase()+'.',65,565)
+ const hostLabel=new URL(settings.siteUrl).hostname.toUpperCase()
+ c.fillText(story?.draft?'DRAFT  /  SOURCE REVIEW PENDING':story?.preview?'LAYOUT PREVIEW  /  UNVERIFIED EXAMPLE':story?.commentary?'COMMENTARY  /  '+hostLabel:'NOT SATIRE. RECEIPTS AT '+hostLabel+'.',65,565,1060)
  write(out+'share/'+(story?.slug||'front')+'.png',canvas.toBuffer('image/png'))
 }
 write(out+'app.webmanifest',JSON.stringify({

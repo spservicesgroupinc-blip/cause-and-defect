@@ -96,6 +96,8 @@ h1+.grid,.deck+.grid{border-top:1px solid;padding-top:28px;margin-top:30px}
 .byline{gap:20px;border-top:1px solid;padding:8px 0}
 .byline>span{margin-right:auto;color:var(--gray)}
 .reader>img{max-height:535px}
+.reader.commentary>img{max-height:none}
+.card[data-story="human-habitat"] img{object-position:center 16%}
 .full{background:var(--card);padding:26px;gap:30px;margin:24px auto 34px;color:#bb191f}
 .full div{width:37%}
 .full strong{display:block;color:var(--ink);font-size:15px;letter-spacing:0;text-transform:none;margin-top:5px}

@@ -31,7 +31,7 @@ const image=(s,priority=false)=>`<img src="/assets/${escape(s.image)}" alt="${es
 const save=(s,compact=false)=>`<button class="save ${compact?'compact':''}" data-save="${s.slug}" aria-label="Save story" aria-pressed="false">${icon('bookmark')}<span>Save</span></button>`
 const headline=s=>s.highlight?escape(s.headline).replace(escape(s.highlight),`<mark>${escape(s.highlight)}</mark>`):escape(s.headline)
 const label=s=>escape(sections[s.section][0])
-const metadata=s=>s.draft?'Draft':s.preview?'Preview':`${s.verified?'Verified &nbsp;•&nbsp; ':''}${s.sources.length} source${s.sources.length===1?'':'s'}`
+const metadata=s=>s.draft?'Draft':s.preview?'Preview':s.commentary?'Commentary':`${s.verified?'Verified &nbsp;•&nbsp; ':''}${s.sources.length} source${s.sources.length===1?'':'s'}`
 const trail=(s,full=false)=>`<div class="trail ${full?'full':''}">
   <div>Cause${full?'':s.causeLabel?' '+escape(s.causeLabel):s.cause.match(/^\d{4}/)?' '+s.cause.slice(0,4):''}${full?`<strong>${escape(s.cause)}</strong>`:''}</div>
   <i></i><div>Defect${full?'':s.defectLabel?' '+escape(s.defectLabel):s.defect.match(/^\d{4}/)?' '+s.defect.slice(0,4):''}${full?`<strong>${escape(s.defect)}</strong>`:''}</div></div>`
@@ -48,7 +48,7 @@ const card=s=>`<article class="card" data-story="${s.slug}" data-section="${s.se
   <a class="photo" tabindex="-1" href="${href(s)}">${image(s)}</a>
   <div class="cardline"><a href="/section/${s.section}/">${label(s)}</a>${save(s,true)}</div>
   <h2><a href="${href(s)}">${escape(s.headline)}</a></h2>
-  <div class="smallchain"><span>Cause <i></i> Defect</span> ${s.draft?'Draft':s.preview?'Preview':'Chain #'+escape(s.chain)}</div>${advisory}
+  <div class="smallchain"><span>Cause <i></i> Defect</span> ${s.commentary?'Commentary':s.draft?'Draft':s.preview?'Preview':'Chain #'+escape(s.chain)}</div>${advisory}
 </article>`
 const grid=stories=>`<div class="grid">${stories.map(card).join('')}</div>`
 const link=(url,title)=>`<a class="more" href="${url}">${title} ${icon('arrow-right')}</a>`
@@ -69,7 +69,7 @@ function article(s,stories){
  const next=stories.find(item=>item.slug===s.next)||(s.seriesPart&&stories.find(item=>item.seriesPart===s.seriesPart+1))
  const words=s.paragraphs.join(' ').trim().split(/\s+/).length
  const readingTime=s.paragraphs.length?Math.ceil(words/225)+' min read':''
- return `<article class="reader">${readingTime?'<div id="progress" aria-hidden="true"></div>':''}
+ return `<article class="reader${s.commentary?' commentary':''}">${readingTime?'<div id="progress" aria-hidden="true"></div>':''}
   ${back}
   <div class="meta"><a href="/section/${s.section}/">${label(s)}</a><span>Chain #${escape(s.chain)} &nbsp;•&nbsp; ${metadata(s)}</span></div>
   <h1${s.headline.length>95?' class="extended"':''}>${headline(s)}</h1>
@@ -106,7 +106,7 @@ export function pages(stories,settings){
  const pages=[]
  function add(path,title,content,active='',story=null){
    const name=title?title+' | Cause & Defect':'Cause & Defect'
-   const meta=story?.draft?'Draft · '+(story.deck||story.paragraphs[0]||story.headline):story?.preview?'Unverified layout preview. '+tagline:story?.deck||tagline
+   const meta=story?.draft?'Draft · '+(story.deck||story.paragraphs[0]||story.headline):story?.preview?'Unverified layout preview. '+tagline:story?.commentary?'Commentary · '+story.headline:story?.deck||tagline
    const base=settings.siteUrl.replace(/\/$/,'')
    pages.push({path,html:`<!DOCTYPE html>
 <html lang="en"><head>
